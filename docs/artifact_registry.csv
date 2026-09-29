@@ -1,0 +1,6 @@
+artifact_id,filename,path,artifact_type,phase,status,authoritative,frozen,description,provenance,notes
+phase_00_research_plan,phase_00_research_plan.md,docs/phase_00_research_plan.md,research_plan,Phase 0,authoritative Phase 0 artifact,true,true,Reconstructed Phase 0 research plan,docs/handoffs/phase_00_handoff.md; docs/decisions/decision_log.md,Reconstructed 2026-09-29; no new scientific decisions; provisional items remain provisional
+phase_00_handoff,phase_00_handoff.md,docs/handoffs/phase_00_handoff.md,handoff,Phase 0,authoritative Phase 0 artifact,true,true,Closed Phase 0 handoff,Existing persisted Phase 0 record,Unchanged
+decision_log,decision_log.md,docs/decisions/decision_log.md,decision_log,Phase 0,authoritative frozen Phase 0 decisions,true,true,DEC_001 through DEC_007,Existing persisted decision log,Existing decisions unchanged; their stated provisional items and reconsideration conditions remain in force
+project_manifest,PROJECT_MANIFEST.md,PROJECT_MANIFEST.md,project_manifest,Project-wide,active project context,true,false,Project scope and current phase,Existing persisted project manifest,Unchanged; living project context
+project_progress,PROJECT_PROGRESS.md,PROJECT_PROGRESS.md,progress_record,Project-wide,active project context,true,false,Phase status and progress,Existing persisted project progress record,Unchanged; living project context

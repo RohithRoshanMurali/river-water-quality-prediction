@@ -1,0 +1,14 @@
+# Minimal Phase 1 environment; Google Colab remains the execution environment.
+# Versions are intentionally unpinned until verified in Colab.
+# This specifies dependencies, not an exact reproducible environment lock.
+name: river-water-quality-phase-01
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - scikit-learn
+  - pyarrow
