@@ -1,0 +1,11 @@
+parameter,file,rows_scanned,chunks_read,chunk_size,columns_read,largest_label_chunk_mb,elapsed_seconds,status,notes
+BOD5,BOD5_GRQA.csv,428505,9,50000,"[""source"", ""site_country""]",5.7,3.12,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.
+COD,COD_GRQA.csv,119220,3,50000,"[""source"", ""site_country""]",5.55,1.64,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.
+DO,DO_GRQA.csv,1704160,35,50000,"[""source"", ""site_country""]",6.631,13.02,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.
+NH4N,NH4N_GRQA.csv,999283,20,50000,"[""source"", ""site_country""]",5.85,14.07,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.
+NO2N,NO2N_GRQA.csv,985250,20,50000,"[""source"", ""site_country""]",6.192,8.9,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.
+NO3N,NO3N_GRQA.csv,1562883,32,50000,"[""source"", ""site_country""]",6.612,14.71,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.
+TEMP,TEMP_GRQA.csv,3297130,66,50000,"[""source"", ""site_country""]",5.7,27.95,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.
+TP,TP_GRQA.csv,1983879,40,50000,"[""source"", ""site_country""]",6.452,16.79,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.
+TSS,TSS_GRQA.csv,974974,20,50000,"[""source"", ""site_country""]",5.7,8.3,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.
+pH,pH_GRQA.csv,3165287,64,50000,"[""source"", ""site_country""]",5.947,20.42,completed,Two-column scan only. Chunk memory is not total runtime memory and does not estimate a full audit-column chunk.

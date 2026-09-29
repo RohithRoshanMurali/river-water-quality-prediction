@@ -1,0 +1,8 @@
+package,version,status
+Python,3.13.15,available
+numpy,2.1.3,available
+pandas,2.2.3,available
+matplotlib,3.10.0,available
+scipy,1.16.3,available
+scikit-learn,1.6.1,available
+pyarrow,23.0.1,available

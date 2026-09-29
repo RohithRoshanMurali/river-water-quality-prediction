@@ -1,0 +1,409 @@
+parameter,year,unit,source_unit,param_form,source_param_form,raw_record_count
+COD,1987,mg/l,mg/l,O2,O2,80
+COD,1988,mg/l,mg/l,O2,O2,139
+COD,1989,mg/l,mg/l,O2,O2,142
+COD,1990,mg/l,mg/l,O2,O2,151
+COD,1991,mg/l,mg/l,O2,O2,65
+COD,1992,mg/l,mg/l,O2,O2,1
+COD,1993,mg/l,mg/l,O2,O2,91
+COD,1994,mg/l,mg/l,O2,O2,152
+COD,1995,mg/l,mg/l,O2,O2,165
+COD,1996,mg/l,mg/l,O2,O2,150
+COD,1997,mg/l,mg/l,O2,O2,171
+COD,1998,mg/l,mg/l,O2,O2,178
+COD,1999,mg/l,mg/l,O2,O2,183
+COD,2000,mg/l,mg/l,O2,O2,187
+COD,2001,mg/l,mg/l,O2,O2,184
+COD,2002,mg/l,mg/l,O2,O2,208
+COD,2003,mg/l,mg/l,O2,O2,342
+COD,2004,mg/l,mg/l,O2,O2,405
+COD,2005,mg/l,mg/l,O2,O2,435
+COD,2006,mg/l,mg/l,O2,O2,482
+COD,2007,mg/l,mg/l,O2,O2,684
+COD,2008,mg/l,mg/l,O2,O2,716
+COD,2009,mg/l,mg/l,O2,O2,873
+COD,2010,mg/l,mg/l,O2,O2,972
+COD,2011,mg/l,mg/l,O2,O2,1099
+COD,2012,mg/l,mg/l,O2,O2,1193
+COD,2013,mg/l,mg/l,O2,O2,1283
+COD,2014,mg/l,mg/l,O2,O2,1244
+COD,2015,mg/l,mg/l,O2,O2,1459
+COD,2016,mg/l,mg/l,O2,O2,1337
+COD,2017,mg/l,mg/l,O2,O2,1534
+COD,2018,mg/l,mg/l,O2,O2,1811
+COD,2019,mg/l,mg/l,O2,O2,2733
+COD,2020,mg/l,mg/l,O2,O2,2588
+COD,2021,mg/l,mg/l,O2,O2,4064
+DO,1974,mg/l,mg/l,O2,O2,1
+DO,1980,mg/l,mg/l,O2,O2,86
+DO,1981,mg/l,mg/l,O2,O2,137
+DO,1982,mg/l,mg/l,O2,O2,220
+DO,1983,mg/l,mg/l,O2,O2,253
+DO,1984,mg/l,mg/l,O2,O2,142
+DO,1985,mg/l,mg/l,O2,O2,84
+DO,1986,mg/l,mg/l,O2,O2,102
+DO,1987,mg/l,mg/l,O2,O2,197
+DO,1988,mg/l,mg/l,O2,O2,197
+DO,1989,mg/l,mg/l,O2,O2,192
+DO,1990,mg/l,mg/l,O2,O2,534
+DO,1991,mg/l,mg/l,O2,O2,1281
+DO,1992,mg/l,mg/l,O2,O2,1551
+DO,1993,mg/l,mg/l,O2,O2,1671
+DO,1994,mg/l,mg/l,O2,O2,1666
+DO,1995,mg/l,mg/l,O2,O2,1764
+DO,1996,mg/l,mg/l,O2,O2,1893
+DO,1997,mg/l,mg/l,O2,O2,1887
+DO,1998,mg/l,mg/l,O2,O2,1882
+DO,1999,mg/l,mg/l,O2,O2,1791
+DO,2000,mg/l,mg/l,O2,O2,1840
+DO,2001,mg/l,mg/l,O2,O2,1938
+DO,2002,mg/l,mg/l,O2,O2,1573
+DO,2003,mg/l,mg/l,O2,O2,1404
+DO,2004,mg/l,mg/l,O2,O2,1578
+DO,2005,mg/l,mg/l,O2,O2,1524
+DO,2006,mg/l,mg/l,O2,O2,1465
+DO,2007,mg/l,mg/l,O2,O2,1392
+DO,2008,mg/l,mg/l,O2,O2,1451
+DO,2009,mg/l,mg/l,O2,O2,1497
+DO,2010,mg/l,mg/l,O2,O2,1734
+DO,2011,mg/l,mg/l,O2,O2,1670
+DO,2012,mg/l,mg/l,O2,O2,1647
+DO,2013,mg/l,mg/l,O2,O2,1805
+DO,2014,mg/l,mg/l,O2,O2,1849
+DO,2015,mg/l,mg/l,O2,O2,1732
+DO,2016,mg/l,mg/l,O2,O2,1562
+DO,2017,mg/l,mg/l,O2,O2,811
+DO,2018,mg/l,mg/l,O2,O2,13807
+DO,2019,mg/l,mg/l,O2,O2,15382
+DO,2020,mg/l,mg/l,O2,O2,17114
+DO,2021,mg/l,mg/l,O2,O2,10190
+NH4N,1978,mg/l,mg/l,N,N,1
+NH4N,1980,mg/l,mg/l,N,N,9
+NH4N,1981,mg/l,mg/l,N,N,67
+NH4N,1982,mg/l,mg/l,N,N,117
+NH4N,1983,mg/l,mg/l,N,N,115
+NH4N,1984,mg/l,mg/l,N,N,51
+NH4N,1985,mg/l,mg/l,N,N,90
+NH4N,1986,mg/l,mg/l,N,N,98
+NH4N,1987,mg/l,mg/l,N,N,263
+NH4N,1988,mg/l,mg/l,N,N,338
+NH4N,1989,mg/l,mg/l,N,N,528
+NH4N,1990,mg/l,mg/l,N,N,896
+NH4N,1991,mg/l,mg/l,N,N,931
+NH4N,1992,mg/l,mg/l,N,N,863
+NH4N,1993,mg/l,mg/l,N,N,868
+NH4N,1994,mg/l,mg/l,N,N,1102
+NH4N,1995,mg/l,mg/l,N,N,1336
+NH4N,1996,mg/l,mg/l,N,N,1195
+NH4N,1997,mg/l,mg/l,N,N,1330
+NH4N,1998,mg/l,mg/l,N,N,1310
+NH4N,1999,mg/l,mg/l,N,N,1142
+NH4N,2000,mg/l,mg/l,N,N,1012
+NH4N,2001,mg/l,mg/l,N,N,940
+NH4N,2002,mg/l,mg/l,N,N,868
+NH4N,2003,mg/l,mg/l,N,N,614
+NH4N,2004,mg/l,mg/l,N,N,700
+NH4N,2005,mg/l,mg/l,N,N,560
+NH4N,2006,mg/l,mg/l,N,N,530
+NH4N,2007,mg/l,mg/l,N,N,677
+NH4N,2008,mg/l,mg/l,N,N,725
+NH4N,2009,mg/l,mg/l,N,N,853
+NH4N,2010,mg/l,mg/l,N,N,907
+NH4N,2011,mg/l,mg/l,N,N,901
+NH4N,2012,mg/l,mg/l,N,N,948
+NH4N,2013,mg/l,mg/l,N,N,1139
+NH4N,2014,mg/l,mg/l,N,N,1183
+NH4N,2015,mg/l,mg/l,N,N,1242
+NH4N,2016,mg/l,mg/l,N,N,1223
+NH4N,2017,mg/l,mg/l,N,N,1074
+NH4N,2018,mg/l,mg/l,N,N,991
+NH4N,2019,mg/l,mg/l,N,N,1713
+NH4N,2020,mg/l,mg/l,N,N,10289
+NH4N,2021,mg/l,mg/l,N,N,4099
+NO2N,1966,mg/l,mg/l,N,N,1
+NO2N,1968,mg/l,mg/l,N,N,2
+NO2N,1973,mg/l,mg/l,N,N,24
+NO2N,1974,mg/l,mg/l,N,N,21
+NO2N,1975,mg/l,mg/l,N,N,3
+NO2N,1976,mg/l,mg/l,N,N,16
+NO2N,1977,mg/l,mg/l,N,N,26
+NO2N,1978,mg/l,mg/l,N,N,9
+NO2N,1979,mg/l,mg/l,N,N,19
+NO2N,1980,mg/l,mg/l,N,N,52
+NO2N,1981,mg/l,mg/l,N,N,171
+NO2N,1982,mg/l,mg/l,N,N,303
+NO2N,1983,mg/l,mg/l,N,N,254
+NO2N,1984,mg/l,mg/l,N,N,183
+NO2N,1985,mg/l,mg/l,N,N,195
+NO2N,1986,mg/l,mg/l,N,N,277
+NO2N,1987,mg/l,mg/l,N,N,197
+NO2N,1988,mg/l,mg/l,N,N,187
+NO2N,1989,mg/l,mg/l,N,N,228
+NO2N,1990,mg/l,mg/l,N,N,397
+NO2N,1991,mg/l,mg/l,N,N,656
+NO2N,1992,mg/l,mg/l,N,N,1015
+NO2N,1993,mg/l,mg/l,N,N,1067
+NO2N,1994,mg/l,mg/l,N,N,1222
+NO2N,1995,mg/l,mg/l,N,N,1294
+NO2N,1996,mg/l,mg/l,N,N,1290
+NO2N,1997,mg/l,mg/l,N,N,1269
+NO2N,1998,mg/l,mg/l,N,N,1306
+NO2N,1999,mg/l,mg/l,N,N,1467
+NO2N,2000,mg/l,mg/l,N,N,1398
+NO2N,2001,mg/l,mg/l,N,N,1064
+NO2N,2002,mg/l,mg/l,N,N,1001
+NO2N,2003,mg/l,mg/l,N,N,1023
+NO2N,2004,mg/l,mg/l,N,N,941
+NO2N,2005,mg/l,mg/l,N,N,1169
+NO2N,2006,mg/l,mg/l,N,N,1370
+NO2N,2007,mg/l,mg/l,N,N,1603
+NO2N,2008,mg/l,mg/l,N,N,1560
+NO2N,2009,mg/l,mg/l,N,N,1317
+NO2N,2010,mg/l,mg/l,N,N,1452
+NO2N,2011,mg/l,mg/l,N,N,1570
+NO2N,2012,mg/l,mg/l,N,N,1313
+NO2N,2013,mg/l,mg/l,N,N,1238
+NO2N,2014,mg/l,mg/l,N,N,1115
+NO2N,2015,mg/l,mg/l,N,N,1241
+NO2N,2016,mg/l,mg/l,N,N,933
+NO2N,2017,mg/l,mg/l,N,N,662
+NO2N,2018,mg/l,mg/l,N,N,379
+NO2N,2019,mg/l,mg/l,N,N,791
+NO2N,2020,mg/l,mg/l,N,N,1784
+NO2N,2021,mg/l,mg/l,N,N,3307
+NO3N,1963,mg/l,mg/l,N,N,2
+NO3N,1964,mg/l,mg/l,N,N,5
+NO3N,1967,mg/l,mg/l,N,N,2
+NO3N,1970,mg/l,mg/l,N,N,7
+NO3N,1971,mg/l,mg/l,N,N,12
+NO3N,1972,mg/l,mg/l,N,N,24
+NO3N,1973,mg/l,mg/l,N,N,12
+NO3N,1974,mg/l,mg/l,N,N,12
+NO3N,1975,mg/l,mg/l,N,N,12
+NO3N,1976,mg/l,mg/l,N,N,12
+NO3N,1977,mg/l,mg/l,N,N,12
+NO3N,1978,mg/l,mg/l,N,N,12
+NO3N,1979,mg/l,mg/l,N,N,18
+NO3N,1980,mg/l,mg/l,N,N,80
+NO3N,1981,mg/l,mg/l,N,N,368
+NO3N,1982,mg/l,mg/l,N,N,400
+NO3N,1983,mg/l,mg/l,N,N,384
+NO3N,1984,mg/l,mg/l,N,N,388
+NO3N,1985,mg/l,mg/l,N,N,345
+NO3N,1986,mg/l,mg/l,N,N,383
+NO3N,1987,mg/l,mg/l,N,N,358
+NO3N,1988,mg/l,mg/l,N,N,590
+NO3N,1989,mg/l,mg/l,N,N,655
+NO3N,1990,mg/l,mg/l,N,N,1183
+NO3N,1991,mg/l,mg/l,N,N,1678
+NO3N,1992,mg/l,mg/l,N,N,1848
+NO3N,1993,mg/l,mg/l,N,N,1951
+NO3N,1994,mg/l,mg/l,N,N,2059
+NO3N,1995,mg/l,mg/l,N,N,2268
+NO3N,1996,mg/l,mg/l,N,N,2253
+NO3N,1997,mg/l,mg/l,N,N,2230
+NO3N,1998,mg/l,mg/l,N,N,2282
+NO3N,1999,mg/l,mg/l,N,N,2275
+NO3N,2000,mg/l,mg/l,N,N,2176
+NO3N,2001,mg/l,mg/l,N,N,1779
+NO3N,2002,mg/l,mg/l,N,N,1382
+NO3N,2003,mg/l,mg/l,N,N,1549
+NO3N,2004,mg/l,mg/l,N,N,1467
+NO3N,2005,mg/l,mg/l,N,N,1769
+NO3N,2006,mg/l,mg/l,N,N,1777
+NO3N,2007,mg/l,mg/l,N,N,1800
+NO3N,2008,mg/l,mg/l,N,N,2012
+NO3N,2009,mg/l,mg/l,N,N,1920
+NO3N,2010,mg/l,mg/l,N,N,2087
+NO3N,2011,mg/l,mg/l,N,N,2175
+NO3N,2012,mg/l,mg/l,N,N,1956
+NO3N,2013,mg/l,mg/l,N,N,1871
+NO3N,2014,mg/l,mg/l,N,N,1761
+NO3N,2015,mg/l,mg/l,N,N,1678
+NO3N,2016,mg/l,mg/l,N,N,1375
+NO3N,2017,mg/l,mg/l,N,N,791
+NO3N,2018,mg/l,mg/l,N,N,427
+NO3N,2019,mg/l,mg/l,N,N,832
+NO3N,2020,mg/l,mg/l,N,N,14224
+NO3N,2021,mg/l,mg/l,N,N,5060
+TEMP,1963,Deg C,°C,,,6
+TEMP,1964,Deg C,°C,,,24
+TEMP,1965,Deg C,°C,,,24
+TEMP,1966,Deg C,°C,,,24
+TEMP,1967,Deg C,°C,,,24
+TEMP,1968,Deg C,°C,,,24
+TEMP,1969,Deg C,°C,,,37
+TEMP,1970,Deg C,°C,,,36
+TEMP,1971,Deg C,°C,,,38
+TEMP,1972,Deg C,°C,,,187
+TEMP,1973,Deg C,°C,,,263
+TEMP,1974,Deg C,°C,,,283
+TEMP,1975,Deg C,°C,,,256
+TEMP,1976,Deg C,°C,,,320
+TEMP,1977,Deg C,°C,,,340
+TEMP,1978,Deg C,°C,,,382
+TEMP,1979,Deg C,°C,,,213
+TEMP,1980,Deg C,°C,,,344
+TEMP,1981,Deg C,°C,,,254
+TEMP,1982,Deg C,°C,,,270
+TEMP,1983,Deg C,°C,,,367
+TEMP,1984,Deg C,°C,,,286
+TEMP,1985,Deg C,°C,,,290
+TEMP,1986,Deg C,°C,,,268
+TEMP,1987,Deg C,°C,,,684
+TEMP,1988,Deg C,°C,,,949
+TEMP,1989,Deg C,°C,,,1146
+TEMP,1990,Deg C,°C,,,1757
+TEMP,1991,Deg C,°C,,,2351
+TEMP,1992,Deg C,°C,,,2729
+TEMP,1993,Deg C,°C,,,2888
+TEMP,1994,Deg C,°C,,,2827
+TEMP,1995,Deg C,°C,,,2807
+TEMP,1996,Deg C,°C,,,2882
+TEMP,1997,Deg C,°C,,,3019
+TEMP,1998,Deg C,°C,,,3095
+TEMP,1999,Deg C,°C,,,3076
+TEMP,2000,Deg C,°C,,,3125
+TEMP,2001,Deg C,°C,,,3114
+TEMP,2002,Deg C,°C,,,2686
+TEMP,2003,Deg C,°C,,,2366
+TEMP,2004,Deg C,°C,,,2575
+TEMP,2005,Deg C,°C,,,2569
+TEMP,2006,Deg C,°C,,,2466
+TEMP,2007,Deg C,°C,,,2406
+TEMP,2008,Deg C,°C,,,2637
+TEMP,2009,Deg C,°C,,,2547
+TEMP,2010,Deg C,°C,,,2587
+TEMP,2011,Deg C,°C,,,2607
+TEMP,2012,Deg C,°C,,,2604
+TEMP,2013,Deg C,°C,,,2760
+TEMP,2014,Deg C,°C,,,2784
+TEMP,2015,Deg C,°C,,,2674
+TEMP,2016,Deg C,°C,,,2311
+TEMP,2017,Deg C,°C,,,2548
+TEMP,2018,Deg C,°C,,,2688
+TEMP,2019,Deg C,°C,,,3734
+TEMP,2020,Deg C,°C,,,3845
+TEMP,2021,Deg C,°C,,,9332
+TP,1980,mg/l,mg/l,P,P,13
+TP,1981,mg/l,mg/l,P,P,98
+TP,1982,mg/l,mg/l,P,P,202
+TP,1983,mg/l,mg/l,P,P,243
+TP,1984,mg/l,mg/l,P,P,238
+TP,1985,mg/l,mg/l,P,P,255
+TP,1986,mg/l,mg/l,P,P,303
+TP,1987,mg/l,mg/l,P,P,207
+TP,1988,mg/l,mg/l,P,P,276
+TP,1989,mg/l,mg/l,P,P,438
+TP,1990,mg/l,mg/l,P,P,690
+TP,1991,mg/l,mg/l,P,P,858
+TP,1992,mg/l,mg/l,P,P,962
+TP,1993,mg/l,mg/l,P,P,1136
+TP,1994,mg/l,mg/l,P,P,1210
+TP,1995,mg/l,mg/l,P,P,1275
+TP,1996,mg/l,mg/l,P,P,1255
+TP,1997,mg/l,mg/l,P,P,1175
+TP,1998,mg/l,mg/l,P,P,1119
+TP,1999,mg/l,mg/l,P,P,1154
+TP,2000,mg/l,mg/l,P,P,1156
+TP,2001,mg/l,mg/l,P,P,1233
+TP,2002,mg/l,mg/l,P,P,980
+TP,2003,mg/l,mg/l,P,P,700
+TP,2004,mg/l,mg/l,P,P,873
+TP,2005,mg/l,mg/l,P,P,1032
+TP,2006,mg/l,mg/l,P,P,1145
+TP,2007,mg/l,mg/l,P,P,1129
+TP,2008,mg/l,mg/l,P,P,709
+TP,2009,mg/l,mg/l,P,P,667
+TP,2010,mg/l,mg/l,P,P,685
+TP,2011,mg/l,mg/l,P,P,657
+TP,2012,mg/l,mg/l,P,P,852
+TP,2013,mg/l,mg/l,P,P,837
+TP,2014,mg/l,mg/l,P,P,710
+TP,2015,mg/l,mg/l,P,P,729
+TP,2016,mg/l,mg/l,P,P,831
+TP,2017,mg/l,mg/l,P,P,1462
+TP,2018,mg/l,mg/l,P,P,1637
+TP,2019,mg/l,mg/l,P,P,2194
+TP,2020,mg/l,mg/l,P,P,1517
+TP,2021,mg/l,mg/l,P,P,1587
+TSS,1978,mg/l,mg/l,,,1
+TSS,2002,mg/l,mg/l,,,1
+TSS,2003,mg/l,mg/l,,,153
+TSS,2004,mg/l,mg/l,,,126
+TSS,2005,mg/l,mg/l,,,124
+TSS,2006,mg/l,mg/l,,,147
+TSS,2007,mg/l,mg/l,,,151
+TSS,2008,mg/l,mg/l,,,143
+TSS,2009,mg/l,mg/l,,,132
+TSS,2010,mg/l,mg/l,,,133
+TSS,2011,mg/l,mg/l,,,125
+TSS,2012,mg/l,mg/l,,,106
+TSS,2013,mg/l,mg/l,,,179
+TSS,2014,mg/l,mg/l,,,173
+TSS,2015,mg/l,mg/l,,,302
+TSS,2016,mg/l,mg/l,,,303
+TSS,2017,mg/l,mg/l,,,324
+TSS,2018,mg/l,mg/l,,,311
+TSS,2019,mg/l,mg/l,,,435
+TSS,2020,mg/l,mg/l,,,302
+TSS,2021,mg/l,mg/l,,,832
+pH,1963,pH,---,,,13
+pH,1964,pH,---,,,47
+pH,1965,pH,---,,,48
+pH,1966,pH,---,,,48
+pH,1967,pH,---,,,48
+pH,1968,pH,---,,,48
+pH,1969,pH,---,,,58
+pH,1970,pH,---,,,51
+pH,1971,pH,---,,,66
+pH,1972,pH,---,,,333
+pH,1973,pH,---,,,423
+pH,1974,pH,---,,,453
+pH,1975,pH,---,,,369
+pH,1976,pH,---,,,486
+pH,1977,pH,---,,,665
+pH,1978,pH,---,,,785
+pH,1979,pH,---,,,1108
+pH,1980,pH,---,,,1779
+pH,1981,pH,---,,,1873
+pH,1982,pH,---,,,2111
+pH,1983,pH,---,,,1999
+pH,1984,pH,---,,,1788
+pH,1985,pH,---,,,1741
+pH,1986,pH,---,,,1791
+pH,1987,pH,---,,,1654
+pH,1988,pH,---,,,1682
+pH,1989,pH,---,,,1888
+pH,1990,pH,---,,,2640
+pH,1991,pH,---,,,3199
+pH,1992,pH,---,,,3418
+pH,1993,pH,---,,,3585
+pH,1994,pH,---,,,3745
+pH,1995,pH,---,,,3955
+pH,1996,pH,---,,,3928
+pH,1997,pH,---,,,3955
+pH,1998,pH,---,,,4124
+pH,1999,pH,---,,,4263
+pH,2000,pH,---,,,4490
+pH,2001,pH,---,,,4605
+pH,2002,pH,---,,,4164
+pH,2003,pH,---,,,3846
+pH,2004,pH,---,,,4082
+pH,2005,pH,---,,,4144
+pH,2006,pH,---,,,4064
+pH,2007,pH,---,,,3860
+pH,2008,pH,---,,,4075
+pH,2009,pH,---,,,3988
+pH,2010,pH,---,,,4056
+pH,2011,pH,---,,,4208
+pH,2012,pH,---,,,4099
+pH,2013,pH,---,,,3929
+pH,2014,pH,---,,,4030
+pH,2015,pH,---,,,4080
+pH,2016,pH,---,,,3780
+pH,2017,pH,---,,,4295
+pH,2018,pH,---,,,18224
+pH,2019,pH,---,,,21343
+pH,2020,pH,---,,,21167
+pH,2021,pH,---,,,16890

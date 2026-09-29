@@ -1,0 +1,11 @@
+parameter,raw_records,unique_stations,unique_station_dates,repeated_station_dates,records_on_repeated_station_dates,excess_records_beyond_one_per_station_date,max_records_per_station_date,repeated_dates_with_multiple_value_texts,blank_observation_id_rows,distinct_nonblank_observation_ids,repeated_observation_ids,excess_records_for_repeated_observation_ids,station_date_repeat_distribution,status,step_6_counts_reconciled
+BOD5,0,0,0,0,0,0,0,0,0,0,0,0,{},no matching records,True
+COD,27501,569,27297,203,407,204,3,203,0,27501,0,0,"{""1"": 27094, ""2"": 202, ""3"": 1}",audited,True
+DO,102496,2146,102042,452,906,454,3,452,0,102496,0,0,"{""1"": 101590, ""2"": 450, ""3"": 2}",audited,True
+NH4N,45838,1601,44657,1169,2350,1181,3,1169,0,45838,0,0,"{""1"": 43488, ""2"": 1157, ""3"": 12}",audited,True
+NO2N,41382,528,39554,1816,3644,1828,3,1816,0,41382,0,0,"{""1"": 37738, ""2"": 1804, ""3"": 12}",audited,True
+NO3N,75988,1855,72822,3113,6279,3166,3,3113,0,75988,0,0,"{""1"": 69709, ""2"": 3060, ""3"": 53}",audited,True
+TEMP,101735,711,97313,4407,8829,4422,3,4407,0,101735,0,0,"{""1"": 92906, ""2"": 4392, ""3"": 15}",audited,True
+TP,36429,427,34665,1750,3514,1764,3,1750,0,36429,0,0,"{""1"": 32915, ""2"": 1736, ""3"": 14}",audited,True
+TSS,4503,100,4476,25,52,27,3,25,0,4503,0,0,"{""1"": 4451, ""2"": 23, ""3"": 2}",audited,True
+pH,211586,2331,162588,42016,91014,48998,6,30394,0,211586,0,0,"{""1"": 120572, ""2"": 37676, ""3"": 1714, ""4"": 2612, ""5"": 12, ""6"": 2}",audited,True

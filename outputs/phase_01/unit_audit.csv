@@ -1,0 +1,10 @@
+parameter,unit,source_unit,param_form,source_param_form,raw_record_count
+COD,mg/l,mg/l,O2,O2,27501
+DO,mg/l,mg/l,O2,O2,102496
+NH4N,mg/l,mg/l,N,N,45838
+NO2N,mg/l,mg/l,N,N,41382
+NO3N,mg/l,mg/l,N,N,75988
+TEMP,Deg C,°C,,,101735
+TP,mg/l,mg/l,P,P,36429
+TSS,mg/l,mg/l,,,4503
+pH,pH,---,,,211586
