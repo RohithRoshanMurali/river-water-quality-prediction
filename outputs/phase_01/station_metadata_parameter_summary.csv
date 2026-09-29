@@ -1,0 +1,11 @@
+parameter,raw_records,unique_stations,rows_missing_either_coordinate,rows_with_invalid_nonblank_coordinate,stations_with_multiple_valid_coordinate_pairs,stations_with_multiple_drainage_labels,stations_missing_drainage_on_all_records,stations_missing_drainage_on_some_records,status
+BOD5,0,0,0,0,0,0,0,0,no matching records
+COD,27501,569,0,0,0,0,60,0,audited
+DO,102496,2146,0,0,0,0,276,0,audited
+NH4N,45838,1601,0,0,0,0,213,0,audited
+NO2N,41382,528,0,0,0,0,78,0,audited
+NO3N,75988,1855,0,0,0,0,257,0,audited
+TEMP,101735,711,0,0,0,0,81,0,audited
+TP,36429,427,0,0,0,0,60,0,audited
+TSS,4503,100,0,0,0,0,12,0,audited
+pH,211586,2331,0,0,0,0,286,0,audited

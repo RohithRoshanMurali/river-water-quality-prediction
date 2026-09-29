@@ -1,0 +1,12 @@
+latitude,longitude,station_id_count,station_ids,notes
+9.979797,76.332922,2,"[""IND00796"", ""IND00797""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+14.514278,75.785697,3,"[""IND01103"", ""IND01104"", ""IND01105""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+21.924217,86.717897,2,"[""IND00899"", ""IND01617""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+22.2375,84.80333333,2,"[""IND02661"", ""IND02662""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+24.659547,93.981703,2,"[""IND01125"", ""IND01136""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+25.588972,83.985861,2,"[""IND01292"", ""IND01293""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+27.510417,94.953333,2,"[""IND00197"", ""IND00356""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+27.55111111,88.46111111,2,"[""IND02652"", ""IND02691""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+29.766164,75.743274,2,"[""IND00195"", ""IND01186""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+30.07583333,78.28694444,2,"[""IND02518"", ""IND02560""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."
+32.133677,76.533882,2,"[""IND01838"", ""IND01839""]","Exact numeric coordinate match; possible co-location or metadata issue, not a confirmed duplicate station."

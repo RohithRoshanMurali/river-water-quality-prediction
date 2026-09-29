@@ -1,0 +1,94 @@
+parameter,field,exact_label,is_blank_or_whitespace,raw_record_count
+COD,detection_limit_flag,,True,27501
+COD,obs_iqr_outlier,no,False,26700
+COD,obs_iqr_outlier,yes,False,801
+COD,source_param_code,COD,False,27501
+COD,source_param_name,Chemical Oxygen Demand,False,27501
+COD,filtration,,True,27501
+COD,GEMSTAT_meta_Parameter_Description,A measure of oxygen consumption during decomposition of organic and inorganic substances by a chemical oxidant. Reported as mg O2/L.,False,27501
+COD,GEMSTAT_meta_Analysis_Method_Code,0,False,27501
+COD,GEMSTAT_meta_Method_Name,,True,27501
+COD,GEMSTAT_meta_Method_Description,Undefined Analysis Method,False,27501
+DO,detection_limit_flag,,True,102496
+DO,obs_iqr_outlier,no,False,101100
+DO,obs_iqr_outlier,yes,False,1396
+DO,source_param_code,O2-Dis,False,102496
+DO,source_param_name,Dissolved Oxygen,False,102496
+DO,filtration,,True,102496
+DO,GEMSTAT_meta_Parameter_Description,Concentration of molecular oxygen dissolved in water.,False,102496
+DO,GEMSTAT_meta_Analysis_Method_Code,0,False,102496
+DO,GEMSTAT_meta_Method_Name,,True,102496
+DO,GEMSTAT_meta_Method_Description,Undefined Analysis Method,False,102496
+NH4N,detection_limit_flag,,True,45838
+NH4N,obs_iqr_outlier,no,False,29930
+NH4N,obs_iqr_outlier,yes,False,15908
+NH4N,source_param_code,NH4N,False,45838
+NH4N,source_param_name,Total Ammonium Nitrogen,False,45838
+NH4N,filtration,,True,45838
+NH4N,GEMSTAT_meta_Parameter_Description,"Combined un-ionized and ionized Ammonia (NH3 + NH4+), reported as Nitrogen. Ammonium (NH4+) is not toxic by itself, as compared to the un-ionized Ammonia (NH3), however, in aqueous solutions Ammonium and Ammonia form an equilibrium, which is mainly determi",False,45838
+NH4N,GEMSTAT_meta_Analysis_Method_Code,0,False,45838
+NH4N,GEMSTAT_meta_Method_Name,,True,45838
+NH4N,GEMSTAT_meta_Method_Description,Undefined Analysis Method,False,45838
+NO2N,detection_limit_flag,,True,41382
+NO2N,obs_iqr_outlier,no,False,31327
+NO2N,obs_iqr_outlier,yes,False,10055
+NO2N,source_param_code,NO2N,False,41382
+NO2N,source_param_name,Nitrite,False,41382
+NO2N,filtration,,True,41382
+NO2N,GEMSTAT_meta_Parameter_Description,Reported as nitrogen.,False,41382
+NO2N,GEMSTAT_meta_Analysis_Method_Code,0,False,41382
+NO2N,GEMSTAT_meta_Method_Name,,True,41382
+NO2N,GEMSTAT_meta_Method_Description,Undefined Analysis Method,False,41382
+NO3N,detection_limit_flag,,True,75988
+NO3N,obs_iqr_outlier,no,False,69826
+NO3N,obs_iqr_outlier,yes,False,6162
+NO3N,source_param_code,NO3N,False,75988
+NO3N,source_param_name,Nitrate,False,75988
+NO3N,filtration,,True,75988
+NO3N,GEMSTAT_meta_Parameter_Description,Reported as nitrogen.,False,75988
+NO3N,GEMSTAT_meta_Analysis_Method_Code,0,False,75988
+NO3N,GEMSTAT_meta_Method_Name,,True,75988
+NO3N,GEMSTAT_meta_Method_Description,Undefined Analysis Method,False,75988
+TEMP,detection_limit_flag,,True,101735
+TEMP,obs_iqr_outlier,no,False,101725
+TEMP,obs_iqr_outlier,yes,False,10
+TEMP,source_param_code,TEMP,False,101735
+TEMP,source_param_name,Water Temperature,False,101735
+TEMP,filtration,,True,101735
+TEMP,GEMSTAT_meta_Parameter_Description,Ambient temperature of the water.,False,101735
+TEMP,GEMSTAT_meta_Analysis_Method_Code,0,False,101735
+TEMP,GEMSTAT_meta_Method_Name,,True,101735
+TEMP,GEMSTAT_meta_Method_Description,Undefined Analysis Method,False,101735
+TP,detection_limit_flag,,True,36429
+TP,obs_iqr_outlier,no,False,33708
+TP,obs_iqr_outlier,yes,False,2721
+TP,source_param_code,TP,False,36429
+TP,source_param_name,Total Phosphorus,False,36429
+TP,filtration,,True,36429
+TP,GEMSTAT_meta_Parameter_Description,"Phosphate fractions in unfiltered samples responding to colorimetric tests after oxidative digestion of the unfiltered sample (including total reactive, acid-hydrolyzable and organic phosphates), reported as phosphorus.",False,36429
+TP,GEMSTAT_meta_Analysis_Method_Code,0,False,36429
+TP,GEMSTAT_meta_Method_Name,,True,36429
+TP,GEMSTAT_meta_Method_Description,Undefined Analysis Method,False,36429
+TSS,detection_limit_flag,,True,4503
+TSS,obs_iqr_outlier,yes,False,2699
+TSS,obs_iqr_outlier,no,False,1804
+TSS,source_param_code,TSS,False,4503
+TSS,source_param_name,Total Suspended Solids,False,4503
+TSS,filtration,,True,4503
+TSS,GEMSTAT_meta_Parameter_Description,Portion of solids retained by a filter.,False,4503
+TSS,GEMSTAT_meta_Analysis_Method_Code,0,False,4503
+TSS,GEMSTAT_meta_Method_Name,,True,4503
+TSS,GEMSTAT_meta_Method_Description,Undefined Analysis Method,False,4503
+pH,detection_limit_flag,,True,211586
+pH,obs_iqr_outlier,no,False,210374
+pH,obs_iqr_outlier,yes,False,1212
+pH,source_param_code,pH,False,211586
+pH,source_param_name,pH,False,211586
+pH,filtration,,True,211586
+pH,GEMSTAT_meta_Parameter_Description,"The negative logarithm of the hydrogen ion concentration, a measure of acidity or alkalinity of water soluble substances.",False,211586
+pH,GEMSTAT_meta_Analysis_Method_Code,0,False,166832
+pH,GEMSTAT_meta_Analysis_Method_Code,pH-POT-insitu,False,44754
+pH,GEMSTAT_meta_Method_Name,,True,166832
+pH,GEMSTAT_meta_Method_Name,Electrometric Method (in situ),False,44754
+pH,GEMSTAT_meta_Method_Description,Undefined Analysis Method,False,166832
+pH,GEMSTAT_meta_Method_Description,"ph Meter, (field measurement)",False,44754
