@@ -3,28 +3,28 @@
 ## Current status
 
 Current phase:
-Phase 1 — Dataset Understanding & Audit (CLOSED)
+Phase 2 — Data Preparation, Target Definition, Feature Definition & Validation Design (CLOSED)
 
 Current task:
-Phase 1 audit, scientific decisions and handoff completed.
+Phase 2 closure audit, repository synchronization and handoff completed.
 
 Last completed task:
-Phase 1 scientific decisions approved and Phase 1 handoff completed.
+Five-fold station-grouped validation assignments validated and Phase 2 closed.
 
 Next task:
-Create the Phase 2 contract, work instructions and current task before constructing processed data.
+Create the Phase 3 work context and first narrowly scoped exploratory-data-analysis task.
 
 ## Phase status
 
 Phase 0 — CLOSED
 Phase 1 — CLOSED
-Phase 2 — READY TO START
-Phase 3 — NOT STARTED
+Phase 2 — CLOSED
+Phase 3 — READY TO START
 Phase 4 — NOT STARTED
 Phase 5 — NOT STARTED
 Phase 6 — NOT STARTED
 
-## Frozen decisions
+## Frozen scientific state
 
 Primary dataset:
 GRQA v1.4
@@ -35,26 +35,17 @@ GEMSTAT
 Study region:
 India
 
+Temporal scope:
+2000–2021
+
 Unit of analysis:
 Monitoring station × calendar date
 
 Daily aggregation:
 Parameter-wise median within station-date
 
-Intended generalization:
-Previously unseen monitoring stations
-
-Primary validation philosophy:
-Grouped validation by station
-
-Diagnostic validation:
-Random observation-level validation
-
-Primary candidate target:
-Dissolved Oxygen — CONFIRMED
-
-Final temporal scope:
-2000–2021
+Primary target:
+Dissolved Oxygen, mg/L
 
 Primary predictors:
 Temperature, pH, Nitrate-N, Nitrite-N, Total phosphorus
@@ -63,32 +54,29 @@ Secondary feature-set variants:
 Ammonium-N, COD
 
 QC and extreme-value treatment:
-Retain observations and flags in the initial construction. Apply only approved sensitivity variants later.
+Observations, unusual values and GRQA flags are retained in the authoritative construction. Approved sensitivity variants remain required later.
 
-Random seed:
-42
+Primary validation design:
+Deterministic five-fold GroupKFold by monitoring station
 
 Primary metrics:
 MAE, RMSE, R²
 
-## Important Phase 1 findings
+Random seed:
+42
 
-- Candidate core dataset: 8,324 station-days
-- Stations: 276
-- Preferred temporal scope: 2000–2021
-- 210 stations have at least 10 observations
-- 133 stations have at least 20 observations
-- 52 stations have at least 50 observations
-- BOD5 has no usable overlap in the India/GEMSTAT subset
-- NH4-N and COD remain secondary candidate predictors
-- Random observation-level validation is expected to be optimistic relative to station-grouped validation
-- Exact GEMSTAT + India filtering returned 647,458 raw parameter records
-- DO passed the Phase 1 coverage audit and is confirmed as the target
-- Core reconstruction reproduced 8,324 station-days across 276 stations
-- The core plus NH4N and COD variant retained 3,455 station-days across 173 stations
-- Detection-limit flags are blank in the selected subset
-- All audited stations have usable coordinates, but drainage-region metadata are incomplete
-- Monitoring composition changed materially during 2020–2021
+## Phase 2 completed outputs
+
+- Primary analysis-ready population: 8,324 station-days across 276 stations
+- Primary + NH4N: 4,991 station-days across 200 stations
+- Primary + COD: 4,303 station-days across 204 stations
+- Primary + NH4N + COD: 3,455 station-days across 173 stations
+- Target and predictor definitions frozen
+- Twelve-check leakage audit passed
+- Five grouped folds persisted for all primary rows and stations
+- Fold size: 1,664–1,665 rows and 55–56 stations per validation fold
+- Target, metadata and four feature matrices persisted and read-back validated
+- No modelling, feature selection, tuning or SHAP performed
 
 ## Required later sensitivity analyses
 
@@ -96,28 +84,33 @@ MAE, RMSE, R²
 - predeclared suspicious-extreme sensitivity
 - pH method sensitivity
 - pre/post-2020 temporal stability sensitivity
-- NH4N and COD secondary feature-set comparison
+- NH4N and COD secondary feature-set comparison with population reporting
 
-These analyses remain required but do not block Phase 1 closure.
+## Phase 3 entry conditions
 
-## Phase 2 entry conditions
+- load persisted Phase 2 datasets rather than rebuilding raw cleaning;
+- align data through `row_id`;
+- preserve the frozen target and predictor hierarchy;
+- use the persisted station-grouped fold assignments for downstream comparisons;
+- keep identifiers, dates, metadata, QC fields and diagnostics out of predictive matrices;
+- do not silently alter the primary population or validation design.
 
-- create the Phase 2 work context before data construction
-- follow the approved Phase 2 input requirements
-- preserve station ID for grouping and exclude it from predictors
-- retain QC flags and unusual values in the initial construction
-- keep NH4N and COD as secondary variants
-- record all filters, aggregation rules and exclusions
+## Important Phase 2 artifact paths
 
-## Important artifact paths
+- `notebooks/phase_02_data_preparation/01_build_analysis_ready_dataset.ipynb`
+- `data/processed/water_quality_analysis_ready.parquet`
+- `data/processed/station_metadata.csv`
+- `data/processed/target.csv`
+- `data/processed/primary_feature_matrix.parquet`
+- `data/processed/secondary_feature_matrix_nh4n.parquet`
+- `data/processed/secondary_feature_matrix_cod.parquet`
+- `data/processed/secondary_feature_matrix_nh4n_cod.parquet`
+- `data/processed/fold_assignments.csv`
+- `outputs/phase_02/target_definition.csv`
+- `outputs/phase_02/feature_definitions.csv`
+- `outputs/phase_02/leakage_audit.csv`
+- `outputs/phase_02/validation_design.csv`
+- `outputs/phase_02/phase_02_readiness_final.csv`
+- `docs/handoffs/phase_02_handoff.md`
 
-- docs/phase_00_research_plan.md
-- docs/handoffs/phase_00_handoff.md
-- docs/handoffs/phase_01_handoff.md
-- docs/data_registry.csv
-- docs/artifact_registry.csv
-- docs/decisions/decision_log.md
-- notebooks/phase_01_dataset_understanding/01_dataset_audit.ipynb
-- outputs/phase_01/phase_01_scientific_decisions_approved.md
-- outputs/phase_01/phase_02_input_requirements_approved.csv
-- outputs/phase_01/phase_01_required_sensitivity_register.csv
+Phase 3 is ready to start after its work context and current task are created.

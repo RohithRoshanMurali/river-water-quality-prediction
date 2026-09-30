@@ -9,7 +9,7 @@ Target definition frozen,COMPLETE,YES,outputs/phase_02/target_definition.csv def
 Primary predictor definitions frozen,COMPLETE,YES,"TEMP, pH, NO3N, NO2N and TP are the only primary predictors."
 Secondary predictor definitions frozen,COMPLETE,YES,NH4N and COD remain prespecified secondary predictors only.
 Authoritative primary dataset persisted,COMPLETE,YES,data/processed/water_quality_analysis_ready.parquet passed schema row key alignment finiteness and read-back checks.
-Target and station metadata views persisted,COMPLETE,YES,target.csv and station_metadata.csv each contain 8,324 uniquely aligned rows.
+Target and station metadata views persisted,COMPLETE,YES,"target.csv and station_metadata.csv each contain 8,324 uniquely aligned rows."
 Primary and secondary feature matrices persisted,COMPLETE,YES,All four feature matrices passed schema row alignment finiteness and read-back checks.
 Leakage audit passed,COMPLETE,YES,All 12 checks in outputs/phase_02/leakage_audit.csv report PASS.
 Station-grouped validation design frozen,COMPLETE,YES,Deterministic five-fold GroupKFold by site_id is documented and target-independent.

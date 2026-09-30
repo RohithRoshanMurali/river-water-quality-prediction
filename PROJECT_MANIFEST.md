@@ -3,13 +3,13 @@
 Project: River Water Quality Prediction
 
 Repository root:
-/content/drive/MyDrive/My_Projects/Repositories/river-water-quality-prediction
+`/content/drive/MyDrive/My_Projects/Repositories/river-water-quality-prediction`
 
 Current phase:
 Phase 2 — Data Preparation, Target Definition, Feature Definition & Validation Design (CLOSED)
 
 Current notebook:
-notebooks/phase_01_dataset_understanding/01_dataset_audit.ipynb
+`notebooks/phase_02_data_preparation/01_build_analysis_ready_dataset.ipynb`
 
 Primary dataset:
 GRQA v1.4
@@ -33,6 +33,7 @@ Primary target:
 Dissolved Oxygen, mg/L
 
 Primary predictors:
+
 - Temperature
 - pH
 - Nitrate-N
@@ -40,17 +41,21 @@ Primary predictors:
 - Total phosphorus
 
 Secondary feature-set variants:
+
 - Ammonium-N
 - COD
 
 Intended generalization:
 Previously unseen GEMSTAT monitoring stations in India
 
-Validation philosophy:
-Primary — grouped validation by station
-Diagnostic — random observation-level validation
+Validation design:
+
+- Primary: deterministic five-fold GroupKFold by monitoring station
+- Station ID is retained for grouping and excluded from predictors
+- Random observation-level splitting is diagnostic only and is not the primary design
 
 Primary metrics:
+
 - MAE
 - RMSE
 - R²
@@ -61,29 +66,57 @@ Spearman correlation if scientifically useful
 Random seed:
 42
 
-Current frozen artifacts:
-- docs/phase_00_research_plan.md
-- docs/handoffs/phase_00_handoff.md
-- docs/decisions/decision_log.md
-- docs/handoffs/phase_01_handoff.md
-- outputs/phase_01/phase_01_scientific_decisions_approved.md
-- outputs/phase_01/phase_02_input_requirements_approved.csv
+## Authoritative Phase 2 population
+
+- Primary: 8,324 station-days across 276 stations
+- Primary + NH4N: 4,991 station-days across 200 stations
+- Primary + COD: 4,303 station-days across 204 stations
+- Primary + NH4N + COD: 3,455 station-days across 173 stations
+
+## Authoritative Phase 2 datasets
+
+- `data/processed/water_quality_analysis_ready.parquet`
+- `data/processed/station_metadata.csv`
+- `data/processed/target.csv`
+- `data/processed/primary_feature_matrix.parquet`
+- `data/processed/secondary_feature_matrix_nh4n.parquet`
+- `data/processed/secondary_feature_matrix_cod.parquet`
+- `data/processed/secondary_feature_matrix_nh4n_cod.parquet`
+- `data/processed/fold_assignments.csv`
+- `data/processed/station_fold_assignments.csv`
+
+## Current frozen artifacts
+
+- `docs/phase_00_research_plan.md`
+- `docs/handoffs/phase_00_handoff.md`
+- `docs/decisions/decision_log.md`
+- `docs/handoffs/phase_01_handoff.md`
+- `outputs/phase_01/phase_01_scientific_decisions_approved.md`
+- `outputs/phase_01/phase_02_input_requirements_approved.csv`
+- `outputs/phase_02/target_definition.csv`
+- `outputs/phase_02/feature_definitions.csv`
+- `outputs/phase_02/leakage_audit.csv`
+- `outputs/phase_02/validation_design.csv`
+- `outputs/phase_02/phase_02_readiness_final.csv`
+- `docs/handoffs/phase_02_handoff.md`
 
 Last completed phase:
 Phase 2 — Data Preparation, Target Definition, Feature Definition & Validation Design
 
 Current task:
-Phase 1 handoff completed. Phase 1 is closed.
+Phase 2 closure audit and handoff completed.
 
 Next task:
-Create the Phase 2 work context and construction plan before building any processed dataset.
+Create the Phase 3 work context and a narrowly scoped first EDA task before running exploratory analysis.
 
-Known limitations:
-- Detection-limit information is unavailable in the selected subset
-- GRQA flag sensitivity remains required
-- Extreme-value sensitivity remains required
-- pH method sensitivity remains required
-- 2020–2021 temporal sensitivity remains required
-- NH4N and COD must be assessed as secondary variants
-- Exact GroupKFold structure not frozen
-- Drainage-region metadata remain incomplete
+## Known limitations and required later analyses
+
+- Detection-limit information is unavailable in the selected subset.
+- GRQA flagged-record sensitivity remains required.
+- Predeclared suspicious-extreme sensitivity remains required.
+- pH method sensitivity remains required.
+- Pre/post-2020 temporal stability sensitivity remains required.
+- NH4N and COD comparisons must report performance and population changes.
+- Drainage-region metadata remain incomplete and supplementary.
+
+Phase 3 and later work must load persisted Phase 2 artifacts and must not repeat raw-data cleaning unless a genuine Phase 2 error is discovered and documented.

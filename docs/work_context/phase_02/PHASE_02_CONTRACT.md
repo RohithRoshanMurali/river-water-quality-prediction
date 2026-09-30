@@ -4,7 +4,7 @@
 Phase 2 — Data Preparation, Target Definition, Feature Definition & Validation Design
 
 ## Status
-READY TO START
+CLOSED
 
 ## Objective
 Construct the authoritative analysis-ready dataset from the audited GRQA v1.4 GEMSTAT India data and freeze the target, feature definitions, leakage controls, and validation assignments required for downstream EDA and modelling.
