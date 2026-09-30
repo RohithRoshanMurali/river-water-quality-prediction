@@ -1,0 +1,2 @@
+column,display_name,role,unit,raw_unit_label,dataset,source_network,country,temporal_scope,construction,missingness,qc_treatment,extreme_value_treatment,detection_limit_treatment,transformation
+dissolved_oxygen_mg_l,Dissolved oxygen,target,mg/L,mg/l,GRQA v1.4,GEMSTAT,India,2000-2021,Parameter-specific median within site_id and calendar date,No missing values in authoritative primary dataset,GRQA flags retained as non-predictive diagnostics,Unusual observations retained; no automatic deletion,No unsupported substitution; detection information unavailable,None

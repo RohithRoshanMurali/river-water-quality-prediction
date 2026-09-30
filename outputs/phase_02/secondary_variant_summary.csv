@@ -1,0 +1,4 @@
+variant,secondary_predictors,output_path,rows,stations,primary_rows,primary_stations,row_retention_percent,station_retention_percent,earliest_date,latest_date,reference_rows,reference_stations,reference_row_match,reference_station_match
+primary_plus_nh4n,NH4N,data/processed/phase_02_intermediate/primary_plus_nh4n_candidate.parquet,4991,200,8324,276,59.9592,72.4638,2000-01-01,2021-12-07,4991,200,True,True
+primary_plus_cod,COD,data/processed/phase_02_intermediate/primary_plus_cod_candidate.parquet,4303,204,8324,276,51.6939,73.913,2000-01-01,2021-12-07,4303,204,True,True
+primary_plus_nh4n_cod,NH4N|COD,data/processed/phase_02_intermediate/primary_plus_nh4n_cod_candidate.parquet,3455,173,8324,276,41.5065,62.6812,2000-01-01,2021-12-07,3455,173,True,True

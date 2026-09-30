@@ -1,0 +1,9 @@
+parameter,source_file,raw_rows_scanned,gemstat_rows,gemstat_india_rows,invalid_date_rows_after_source_country_filter,rows_2000_2021,missing_station_id_rows,missing_date_rows,nonfinite_value_rows,missing_unit_rows
+DO,DO_GRQA.csv,1704160,297964,102496,0,84965,0,0,0,0
+TEMP,TEMP_GRQA.csv,3297130,286809,101735,0,66965,0,0,0,0
+pH,pH_GRQA.csv,3165287,444301,211586,0,151419,0,0,0,0
+NO3N,NO3N_GRQA.csv,1562883,325419,75988,0,51868,0,0,0,0
+NO2N,NO2N_GRQA.csv,985250,225008,41382,0,28231,0,0,0,0
+TP,TP_GRQA.csv,1983879,272790,36429,0,23322,0,0,0,0
+NH4N,NH4N_GRQA.csv,999283,131854,45838,0,33188,0,0,0,0
+COD,COD_GRQA.csv,119220,119220,27501,0,25833,0,0,0,0

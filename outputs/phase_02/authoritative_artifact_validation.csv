@@ -1,0 +1,8 @@
+artifact,path,rows,columns,expected_rows,index_or_key_unique,schema_check,alignment_check,finite_check,row_count_check,status
+water_quality_analysis_ready,data/processed/water_quality_analysis_ready.parquet,8324,145,8324,True,True,True,True,True,PASS
+station_metadata,data/processed/station_metadata.csv,8324,7,8324,True,True,True,True,True,PASS
+target,data/processed/target.csv,8324,1,8324,True,True,True,True,True,PASS
+primary_features,data/processed/primary_feature_matrix.parquet,8324,5,8324,True,True,True,True,True,PASS
+nh4n_features,data/processed/secondary_feature_matrix_nh4n.parquet,4991,6,4991,True,True,True,True,True,PASS
+cod_features,data/processed/secondary_feature_matrix_cod.parquet,4303,6,4303,True,True,True,True,True,PASS
+nh4n_cod_features,data/processed/secondary_feature_matrix_nh4n_cod.parquet,3455,7,3455,True,True,True,True,True,PASS

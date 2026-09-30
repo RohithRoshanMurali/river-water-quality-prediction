@@ -1,0 +1,13 @@
+check_id,description,status,evidence
+LKG-01,Target absent from every feature matrix,PASS,"{'primary': True, 'nh4n': True, 'cod': True, 'nh4n_cod': True}"
+LKG-02,No dissolved-oxygen-derived predictor variables,PASS,The dissolved-oxygen target and DO diagnostic fields are absent. Chemical oxygen demand is an approved independent secondary predictor.
+LKG-03,Station ID absent from feature columns,PASS,site_id is retained only in station_metadata.csv.
+LKG-04,Calendar date absent from feature columns,PASS,calendar_date is retained only in station_metadata.csv.
+LKG-05,Row ID is index-only,PASS,"row_id is the persisted DataFrame index, not a feature column."
+LKG-06,Station metadata absent from feature columns,PASS,Station metadata are isolated in station_metadata.csv.
+LKG-07,"QC, method, source, unit and aggregation diagnostics excluded",PASS,Every feature matrix contains approved measurement columns only.
+LKG-08,No target-based classes or labels,PASS,No classification or target-derived columns were constructed.
+LKG-09,No learned preprocessing applied,PASS,"No imputation, scaling, normalization or encoding was performed."
+LKG-10,No duplicate station-date rows,PASS,"{'primary': 0, 'nh4n': 0, 'cod': 0, 'nh4n_cod': 0}"
+LKG-11,No many-to-many joins,PASS,Parts 2 and 3 used pandas merge validation set to one_to_one.
+LKG-12,Feature identities exactly match approved definitions,PASS,"{'primary': ['nitrate_n_mg_l', 'nitrite_n_mg_l', 'ph', 'temperature_deg_c', 'total_phosphorus_mg_l'], 'nh4n': ['ammonium_n_mg_l', 'nitrate_n_mg_l', 'nitrite_n_mg_l', 'ph', 'temperature_deg_c', 'total_phosphorus_mg_l'], 'cod': ['chemical_oxygen_demand_mg_l', 'nitrate_n_mg_l', 'nitrite_n_mg_l', 'ph', 'temperature_deg_c', 'total_phosphorus_mg_l'], 'nh4n_cod': ['ammonium_n_mg_l', 'chemical_oxygen_demand_mg_l', 'nitrate_n_mg_l', 'nitrite_n_mg_l', 'ph', 'temperature_deg_c', 'total_phosphorus_mg_l']}"

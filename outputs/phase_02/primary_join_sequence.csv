@@ -1,0 +1,7 @@
+stage,parameter_added,left_rows,right_rows,joined_rows,rows_removed,stations,join_validation
+DO base,DO,84823,84823,84823,0,2145,base unique input
+Add TEMP,TEMP,84823,64565,37482,47341,548,one_to_one
+Add pH,pH,37482,115597,37388,94,548,one_to_one
+Add NO3N,NO3N,37388,50471,27230,10158,445,one_to_one
+Add NO2N,NO2N,27230,27266,17945,9285,391,one_to_one
+Add TP,TP,17945,22226,8324,9621,276,one_to_one

@@ -1,0 +1,4 @@
+variant,secondary_predictors,one_to_one_join_check,rows_not_greater_than_primary,duplicate_station_date_keys,missing_measurement_rows,finite_measurement_check,target_occurs_once_check,primary_predictor_identity_check,secondary_predictor_identity_check,no_unintended_secondary_predictors,leakage_role_check,status_before_persistence,persisted_file_exists,persisted_row_check,persisted_schema_check,persisted_duplicate_check,protected_inputs_unchanged,status
+primary_plus_nh4n,NH4N,True,True,0,0,True,True,True,True,True,True,PASS,True,True,True,True,True,PASS
+primary_plus_cod,COD,True,True,0,0,True,True,True,True,True,True,PASS,True,True,True,True,True,PASS
+primary_plus_nh4n_cod,NH4N|COD,True,True,0,0,True,True,True,True,True,True,PASS,True,True,True,True,True,PASS
