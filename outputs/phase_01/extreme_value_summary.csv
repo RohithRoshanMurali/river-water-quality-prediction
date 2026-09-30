@@ -1,0 +1,9 @@
+parameter,rule,operator,threshold,raw_records_all_dates,stations_all_dates,station_dates_all_dates,raw_records_2000_2021,records_with_literal_outlier_yes,records_with_nonblank_detection_flag,minimum_flagged_value,maximum_flagged_value,notes
+DO,DO > 15,>,15.0,42,26,41,38,39,0,15.4,53.0,Raw parameter records; not daily medians or joined complete cases. Threshold is not an exclusion rule.
+DO,DO < 1,<,1.0,594,174,592,556,594,0,0.01,0.99,Raw parameter records; not daily medians or joined complete cases. Threshold is not an exclusion rule.
+TEMP,TEMP > 35,>,35.0,148,77,148,93,10,0,35.1,48.0,Raw parameter records; not daily medians or joined complete cases. Threshold is not an exclusion rule.
+pH,pH < 5,<,5.0,530,81,505,521,530,0,2.0,4.98,Raw parameter records; not daily medians or joined complete cases. Threshold is not an exclusion rule.
+pH,pH > 9.5,>,9.5,208,79,200,170,208,0,9.52,11.0,Raw parameter records; not daily medians or joined complete cases. Threshold is not an exclusion rule.
+NO3N,NO3N > 20,>,20.0,512,119,511,444,512,0,20.0091,181.2,Raw parameter records; not daily medians or joined complete cases. Threshold is not an exclusion rule.
+TP,TP > 5,>,5.0,186,50,181,172,186,0,5.01,90.0,Raw parameter records; not daily medians or joined complete cases. Threshold is not an exclusion rule.
+NO2N,NO2N > 5,>,5.0,42,23,41,30,42,0,5.16,9.936,Raw parameter records; not daily medians or joined complete cases. Threshold is not an exclusion rule.

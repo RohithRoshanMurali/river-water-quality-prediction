@@ -1,0 +1,15 @@
+requirement_id,category,draft_requirement,basis,approval_state
+P2-R01,Scope,Use only records matching source == GEMSTAT and site_country == India.,Frozen Phase 0 scope and verified Phase 1 filter.,Supported
+P2-R02,Temporal scope,"Begin from 2000–2021, subject to the final Phase 1 temporal-scope decision.",Provisional Phase 0 scope; monitoring changes documented.,Provisional
+P2-R03,Observation key,Use monitoring station ID and parsed calendar date as the unique analysis key.,Frozen unit of analysis.,Supported
+P2-R04,Daily aggregation,Aggregate repeated same-day values independently for each parameter using the median.,Frozen Phase 0 aggregation rule.,Supported
+P2-R05,Aggregation metadata,"Retain raw-record counts, distinct-value counts, outlier-flag counts, method-code counts, and detection-flag counts for each station-date-parameter aggregate.",Phase 1 repetition and QC evidence.,Draft requirement
+P2-R06,Target,Prepare dissolved oxygen in mg/L as the provisional target; do not finalize until Phase 1 scientific approval.,Phase 0 candidate target and Phase 1 coverage evidence.,Provisional
+P2-R07,Core predictors,"Prepare TEMP, pH, NO3N, NO2N, and TP as the provisional core predictors.",Frozen candidate set and verified core reconstruction.,Provisional
+P2-R08,Secondary predictors,Prepare NH4N and COD as optional secondary variants without requiring them in the primary core table.,Phase 1 feature-set availability evidence.,Requires scientific approval
+P2-R09,Quality flags,Preserve GRQA outlier flags and related QC metadata; do not apply automatic exclusions before an approved rule exists.,Phase 1 QC audit.,Treatment unresolved
+P2-R10,Extreme values,Preserve unusual values in the initial construction and support transparent sensitivity variants.,Frozen prohibition on automatic removal.,Treatment unresolved
+P2-R11,Station metadata,"Retain station ID, station name, latitude, longitude, and available drainage-region labels as metadata.",Phase 1 station metadata audit.,Supported
+P2-R12,Validation grouping,Preserve station ID for future grouped validation by previously unseen stations.,Frozen validation philosophy.,Supported
+P2-R13,Leakage control,"Keep station identity, dates, aggregation metadata, and QC fields available for splitting and diagnostics, while excluding them from predictors unless later justified.",Frozen intended generalization and leakage controls.,Draft requirement
+P2-R14,Traceability,"Record source filenames, filters, row counts, aggregation rules, and all exclusions in the processed-data build log.",Repository reproducibility requirements.,Supported

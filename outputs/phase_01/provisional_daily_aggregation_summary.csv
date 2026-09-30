@@ -1,0 +1,7 @@
+parameter,raw_records_2000_2021,unique_station_dates_2000_2021,unique_stations_2000_2021,repeated_station_dates_2000_2021,records_on_repeated_dates_2000_2021,excess_records_removed_by_daily_median,maximum_records_per_station_date,repeated_dates_with_multiple_numeric_values,repeated_dates_with_multiple_method_codes,outlier_yes_records_2000_2021,nonblank_detection_flag_records_2000_2021,source_labels,country_labels,unit_labels,aggregation,status
+DO,84965,84823,2145,141,283,142,3,141,0,1343,0,"[""GEMSTAT""]","[""India""]","[""mg/l""]",parameter-wise median within site_id and calendar date,temporary validation table only
+TEMP,66965,64565,711,2385,4785,2400,3,2385,0,10,0,"[""GEMSTAT""]","[""India""]","[""Deg C""]",parameter-wise median within site_id and calendar date,temporary validation table only
+pH,151419,115597,2331,32475,68297,35822,6,24131,31219,1127,0,"[""GEMSTAT""]","[""India""]","[""pH""]",parameter-wise median within site_id and calendar date,temporary validation table only
+NO3N,51868,50471,1855,1381,2778,1397,3,1381,0,5091,0,"[""GEMSTAT""]","[""India""]","[""mg/l""]",parameter-wise median within site_id and calendar date,temporary validation table only
+NO2N,28231,27266,528,958,1923,965,3,958,0,8092,0,"[""GEMSTAT""]","[""India""]","[""mg/l""]",parameter-wise median within site_id and calendar date,temporary validation table only
+TP,23322,22226,427,1082,2178,1096,3,1082,0,2218,0,"[""GEMSTAT""]","[""India""]","[""mg/l""]",parameter-wise median within site_id and calendar date,temporary validation table only

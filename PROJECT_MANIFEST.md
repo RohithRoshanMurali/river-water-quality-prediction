@@ -6,10 +6,10 @@ Repository root:
 /content/drive/MyDrive/My_Projects/Repositories/river-water-quality-prediction
 
 Current phase:
-Phase 1 — Dataset Understanding & Audit
+Phase 2 — Data Preparation, Target Definition, Feature Definition & Validation Design (CLOSED)
 
 Current notebook:
-Not started
+notebooks/phase_01_dataset_understanding/01_dataset_audit.ipynb
 
 Primary dataset:
 GRQA v1.4
@@ -21,7 +21,7 @@ Study region:
 India
 
 Temporal scope:
-Provisional 2000–2021
+2000–2021
 
 Unit of analysis:
 Monitoring station × calendar date
@@ -29,17 +29,17 @@ Monitoring station × calendar date
 Daily aggregation:
 Parameter-wise median within station-date
 
-Primary candidate target:
+Primary target:
 Dissolved Oxygen, mg/L
 
-Primary candidate predictors:
+Primary predictors:
 - Temperature
 - pH
 - Nitrate-N
 - Nitrite-N
 - Total phosphorus
 
-Secondary candidate predictors:
+Secondary feature-set variants:
 - Ammonium-N
 - COD
 
@@ -65,21 +65,25 @@ Current frozen artifacts:
 - docs/phase_00_research_plan.md
 - docs/handoffs/phase_00_handoff.md
 - docs/decisions/decision_log.md
+- docs/handoffs/phase_01_handoff.md
+- outputs/phase_01/phase_01_scientific_decisions_approved.md
+- outputs/phase_01/phase_02_input_requirements_approved.csv
 
 Last completed phase:
-Phase 0 — Research Question, Dataset Selection & Study Design
+Phase 2 — Data Preparation, Target Definition, Feature Definition & Validation Design
 
 Current task:
-Set up Phase 1 environment and audit raw GRQA-GEMSTAT India data.
+Phase 1 handoff completed. Phase 1 is closed.
 
 Next task:
-Create and run Phase 1 dataset audit.
+Create the Phase 2 work context and construction plan before building any processed dataset.
 
 Known limitations:
-- Final target remains provisional until Phase 1 quality audit
-- Final feature set not frozen
-- Exact temporal window not frozen
-- Outlier treatment not frozen
-- Detection-limit treatment not frozen
+- Detection-limit information is unavailable in the selected subset
+- GRQA flag sensitivity remains required
+- Extreme-value sensitivity remains required
+- pH method sensitivity remains required
+- 2020–2021 temporal sensitivity remains required
+- NH4N and COD must be assessed as secondary variants
 - Exact GroupKFold structure not frozen
-- Basin and coordinate use remain provisional
+- Drainage-region metadata remain incomplete

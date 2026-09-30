@@ -1,0 +1,11 @@
+parameter,matched_rows,missing_station_id_rows,missing_date_rows,missing_value_rows,missing_unit_rows,invalid_nonblank_date_rows,rows_without_usable_station_date,nonblank_nonfinite_or_unparsed_value_rows,finite_numeric_value_rows,station_dates_with_any_record,station_dates_with_finite_value,station_dates_without_any_finite_value,absent_metadata_fields,earlier_counts_reconciled
+BOD5,0,0,0,0,0,0,0,0,0,0,0,0,"[""GEMSTAT_meta_Analysis_Method_Code"", ""GEMSTAT_meta_Method_Name"", ""GEMSTAT_meta_Method_Description""]",True
+COD,27501,0,0,0,0,0,0,0,27501,27297,27297,0,[],True
+DO,102496,0,0,0,0,0,0,0,102496,102042,102042,0,[],True
+NH4N,45838,0,0,0,0,0,0,0,45838,44657,44657,0,[],True
+NO2N,41382,0,0,0,0,0,0,0,41382,39554,39554,0,[],True
+NO3N,75988,0,0,0,0,0,0,0,75988,72822,72822,0,[],True
+TEMP,101735,0,0,0,0,0,0,0,101735,97313,97313,0,[],True
+TP,36429,0,0,0,0,0,0,0,36429,34665,34665,0,[],True
+TSS,4503,0,0,0,0,0,0,0,4503,4476,4476,0,[],True
+pH,211586,0,0,0,0,0,0,0,211586,162588,162588,0,[],True

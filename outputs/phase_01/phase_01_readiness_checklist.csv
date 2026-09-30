@@ -1,0 +1,19 @@
+item,status,blocking_for_phase_2_dataset,evidence
+Exact GEMSTAT + India filtering verified,COMPLETE,YES,"647,458 matching raw parameter records."
+Raw schemas and required columns audited,COMPLETE,YES,Saved schema inventory and column map exist.
+Units and parameter forms audited,COMPLETE,YES,One unit/form combination per available parameter.
+Station/date/value completeness audited,COMPLETE,YES,No missing required keys or nonfinite values.
+Repeated same-day measurements audited,COMPLETE,YES,Repeated dates and method-code variation documented.
+Daily median reconstruction verified,COMPLETE,YES,"Core reconstruction reproduced 8,324 station-days."
+Target coverage and distribution audited,COMPLETE,YES,"DO coverage, distribution, extremes, and flags documented."
+Candidate-predictor availability audited,COMPLETE,YES,Pairwise and complete-case availability documented.
+Station and spatial metadata audited,COMPLETE,YES,Coordinates complete; drainage metadata incomplete.
+Temporal monitoring changes audited,COMPLETE,YES,Large 2020–2021 concentration documented.
+Detection-limit semantics resolved,UNRESOLVED,YES,Detection-limit fields are blank in the selected subset.
+GRQA outlier-flag treatment approved,UNRESOLVED,YES,Flag prevalence varies strongly by parameter.
+Extreme-value handling approved,UNRESOLVED,YES,No automatic exclusions are scientifically justified yet.
+pH method sensitivity approach approved,UNRESOLVED,YES,Two method codes and substantial same-day repetition exist.
+Final temporal scope approved,UNRESOLVED,YES,2000–2021 remains provisional.
+Final target approved,UNRESOLVED,YES,DO remains the provisional target.
+Final primary and secondary feature sets approved,UNRESOLVED,YES,Availability evidence exists; scientific approval remains.
+Phase 1 handoff completed,NOT STARTED,YES,Complete after scientific decisions are recorded.

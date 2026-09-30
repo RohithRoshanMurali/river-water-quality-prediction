@@ -1,0 +1,7 @@
+topic,status,evidence,remaining_question
+Coverage and distribution,descriptive evidence available,target_quality_summary.csv; target_station_coverage.csv,"Assess adequacy within the eventual audited predictor-overlap subset, not only the full DO archive."
+Units,label consistency verified,unit_audit.csv,Matching source and GRQA labels do not independently verify upstream measurement accuracy.
+Extreme values,unresolved,extreme_value_audit.csv; extreme_value_station_context.csv,Review extreme cases and whether they occur in the eventual analysis subset; do not delete them automatically.
+Detection limits and QC,representation audited; semantics unresolved,qc_detection_limit_summary.csv; qc_field_value_counts.csv,Establish the meaning of blank censoring flags and the upstream outlier procedure.
+Station generalization,coverage documented; identity review pending,station_metadata_audit.csv; shared_station_coordinates.csv,Determine whether shared-coordinate station IDs affect independence of later station-grouped validation.
+Target recommendation,pending scientific review,Step 14 evidence package,Recommend CONFIRM DO or DO NOT CONFIRM DO after reviewing the evidence; this code does not make that decision.

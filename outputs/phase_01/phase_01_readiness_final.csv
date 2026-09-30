@@ -1,0 +1,19 @@
+item,status,blocking_for_phase_2_dataset,evidence
+Exact GEMSTAT + India filtering verified,COMPLETE,YES,"647,458 matching raw parameter records."
+Raw schemas and required columns audited,COMPLETE,YES,Saved schema inventory and column map exist.
+Units and parameter forms audited,COMPLETE,YES,One unit/form combination per available parameter.
+Station/date/value completeness audited,COMPLETE,YES,No missing required keys or nonfinite values.
+Repeated same-day measurements audited,COMPLETE,YES,Repeated dates and method-code variation documented.
+Daily median reconstruction verified,COMPLETE,YES,"Core reconstruction reproduced 8,324 station-days."
+Target coverage and distribution audited,COMPLETE,YES,"DO coverage, distribution, extremes, and flags documented."
+Candidate-predictor availability audited,COMPLETE,YES,Pairwise and complete-case availability documented.
+Station and spatial metadata audited,COMPLETE,YES,Coordinates complete; drainage metadata incomplete.
+Temporal monitoring changes audited,COMPLETE,YES,Large 2020–2021 concentration documented.
+Detection-limit semantics resolved,COMPLETE,YES,Approved under P1-D01: retain numeric values without unsupported censoring substitution.
+GRQA outlier-flag treatment approved,COMPLETE,YES,Approved under P1-D02: retain flags and require later sensitivity analysis.
+Extreme-value handling approved,COMPLETE,YES,Approved under P1-D03: retain extremes and require later sensitivity analysis.
+pH method sensitivity approach approved,COMPLETE,YES,Approved under P1-D04: daily median primary representation with later method sensitivity.
+Final temporal scope approved,COMPLETE,YES,Approved under P1-D05: retain 2000-2021 with required temporal sensitivity.
+Final target approved,COMPLETE,YES,Approved under P1-D06: dissolved oxygen target confirmed.
+Final primary and secondary feature sets approved,COMPLETE,YES,Approved under P1-D07: core primary predictors; NH4N and COD as secondary variants.
+Phase 1 handoff completed,COMPLETE,YES,docs/handoffs/phase_01_handoff.md created and Phase 1 project status closed.

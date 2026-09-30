@@ -1,0 +1,7 @@
+join_position,parameter_added,rows_before_join,parameter_daily_rows,rows_after_join,stations_after_join,duplicate_keys_after_join,missing_added_values,join_validation
+1,DO,0,84823,84823,2145,0,0,one_to_one
+2,TEMP,84823,64565,37482,548,0,0,one_to_one
+3,pH,37482,115597,37388,548,0,0,one_to_one
+4,NO3N,37388,50471,27230,445,0,0,one_to_one
+5,NO2N,27230,27266,17945,391,0,0,one_to_one
+6,TP,17945,22226,8324,276,0,0,one_to_one

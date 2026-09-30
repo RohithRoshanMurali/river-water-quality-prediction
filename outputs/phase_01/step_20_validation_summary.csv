@@ -1,0 +1,2 @@
+step,input_files_loaded,decision_topics,approved_decisions,decisions_awaiting_approval,raw_files_read,raw_files_modified,processed_dataset_created,model_created,frozen_phase_0_decisions_modified,overall_state
+Step 20 — Scientific decision packet,11,8,0,8,0,0,False,False,False,Decision packet complete; scientific approval pending

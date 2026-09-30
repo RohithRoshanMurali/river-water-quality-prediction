@@ -1,0 +1,2 @@
+step,approved_decisions,option_a_decisions,required_later_sensitivity_analyses,approved_phase_2_requirements,completed_readiness_items,unresolved_readiness_items,remaining_not_started_items,raw_files_read,raw_files_modified,processed_dataset_created,model_created,phase_1_handoff_completed,overall_state
+Step 21 — Record approved scientific decisions,8,8,5,14,17,0,1,0,0,False,False,False,Scientific decisions approved; Phase 1 handoff remains

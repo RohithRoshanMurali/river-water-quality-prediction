@@ -1,0 +1,6 @@
+sensitivity_id,source_decision,topic,required_analysis,timing,blocks_phase_1_closure,status
+SENS-01,P1-D02,GRQA outlier flags,Compare the primary results with a dataset excluding GRQA-flagged records.,Later modelling and robustness stage,False,REQUIRED LATER
+SENS-02,P1-D03,Extreme observations,Apply a predeclared suspicious-extreme sensitivity rule and compare conclusions with the retained-extreme analysis.,Later modelling and robustness stage,False,REQUIRED LATER
+SENS-03,P1-D04,pH method effects,Quantify disagreement between pH methods and compare the daily-median representation with method-specific or restricted-method alternatives.,Preprocessing or robustness stage,False,REQUIRED LATER
+SENS-04,P1-D05,2020-2021 monitoring expansion,Compare temporal distributions and later model results with a sensitivity variant excluding 2020-2021 or using another predeclared pre/post-2020 stability comparison.,EDA and later modelling stage,False,REQUIRED LATER
+SENS-05,P1-D07,NH4N and COD secondary feature sets,Compare secondary feature-set performance while also reporting changes in station and station-day composition.,Later modelling stage,False,REQUIRED LATER
