@@ -6,9 +6,15 @@ Repository root:
 `/content/drive/MyDrive/My_Projects/Repositories/river-water-quality-prediction`
 
 Current phase:
-Phase 2 — Data Preparation, Target Definition, Feature Definition & Validation Design (CLOSED)
+Phase 3 — Environmental Exploratory Analysis
 
-Current notebook:
+Phase 2 status:
+CLOSED
+
+Phase 3 status:
+READY TO START
+
+Completed Phase 2 notebook:
 `notebooks/phase_02_data_preparation/01_build_analysis_ready_dataset.ipynb`
 
 Primary dataset:
@@ -104,10 +110,10 @@ Last completed phase:
 Phase 2 — Data Preparation, Target Definition, Feature Definition & Validation Design
 
 Current task:
-Phase 2 closure audit and handoff completed.
+Prepare Phase 3 Environmental EDA context and begin EDA from persisted Phase 2 artifacts.
 
 Next task:
-Create the Phase 3 work context and a narrowly scoped first EDA task before running exploratory analysis.
+Create the Phase 3 work context and a narrowly scoped first Environmental EDA task before running exploratory analysis.
 
 ## Known limitations and required later analyses
 

@@ -3,16 +3,16 @@
 ## Current status
 
 Current phase:
-Phase 2 — Data Preparation, Target Definition, Feature Definition & Validation Design (CLOSED)
+Phase 3 — Environmental Exploratory Analysis (READY TO START)
 
 Current task:
-Phase 2 closure audit, repository synchronization and handoff completed.
+Prepare Phase 3 Environmental EDA context and begin EDA from persisted Phase 2 artifacts.
 
 Last completed task:
 Five-fold station-grouped validation assignments validated and Phase 2 closed.
 
 Next task:
-Create the Phase 3 work context and first narrowly scoped exploratory-data-analysis task.
+Create the Phase 3 work context and first narrowly scoped Environmental EDA task.
 
 ## Phase status
 
