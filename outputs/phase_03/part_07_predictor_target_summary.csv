@@ -1,0 +1,6 @@
+column,display_name,unit,paired_observations,pearson_correlation,spearman_correlation,spearman_minus_pearson,produced_bins,summed_station_days,minimum_bin_rows,maximum_bin_rows,minimum_binned_target_median_mg_l,maximum_binned_target_median_mg_l,lowest_predictor_bin_target_median_mg_l,highest_predictor_bin_target_median_mg_l,highest_minus_lowest_predictor_bin_median_mg_l
+temperature_deg_c,Water temperature,degrees Celsius,8324,-0.2177349155028824,-0.2776498405149679,-0.05991492501208548,10,8324,554,1045,6.3,7.695,7.695,6.3,-1.3950000000000005
+ph,pH,pH,8324,0.17274869356614514,0.15258710399590336,-0.020161589570241778,10,8324,804,871,6.4,7.0,6.4,6.91,0.5099999999999998
+nitrate_n_mg_l,Nitrate-N,mg/L,8324,-0.0949365828398975,-0.04125645432526589,0.053680128514631616,10,8324,808,856,6.6,7.0,6.86,6.6,-0.2600000000000007
+nitrite_n_mg_l,Nitrite-N,mg/L,8324,-0.0812761488978246,0.021127409083191877,0.10240355798101647,10,8324,442,1182,6.4,7.0,6.4,6.64,0.23999999999999932
+total_phosphorus_mg_l,Total phosphorus,mg/L,8324,-0.15629533437324256,-0.12508334004990448,0.03121199432333807,9,8324,608,1873,5.65,7.06,6.9,5.65,-1.25

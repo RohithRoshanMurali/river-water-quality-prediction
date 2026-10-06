@@ -3,23 +3,23 @@
 ## Current status
 
 Current phase:
-Phase 3 — Environmental Exploratory Analysis (READY TO START)
+Phase 3 — Environmental Exploratory Analysis (CLOSED)
 
 Current task:
-Prepare Phase 3 Environmental EDA context and begin EDA from persisted Phase 2 artifacts.
+Phase 3 closure and handoff — COMPLETE
 
 Last completed task:
-Five-fold station-grouped validation assignments validated and Phase 2 closed.
+Phase 3 final repository audit, closure and handoff — COMPLETE (PASS)
 
 Next task:
-Create the Phase 3 work context and first narrowly scoped Environmental EDA task.
+Phase 4 remains NOT STARTED and requires a separately defined work context and first task.
 
 ## Phase status
 
 Phase 0 — CLOSED
 Phase 1 — CLOSED
 Phase 2 — CLOSED
-Phase 3 — READY TO START
+Phase 3 — CLOSED
 Phase 4 — NOT STARTED
 Phase 5 — NOT STARTED
 Phase 6 — NOT STARTED
@@ -113,4 +113,147 @@ Random seed:
 - `outputs/phase_02/phase_02_readiness_final.csv`
 - `docs/handoffs/phase_02_handoff.md`
 
-Phase 3 is ready to start after its work context and current task are created.
+## Phase 3 startup status
+
+- Work context created under `docs/work_context/phase_03/`
+- All authoritative Phase 2 startup inputs are present
+- Persisted schemas, unique keys, row alignment and fold coverage remain valid
+- `notebooks/phase_03_environmental_eda/` exists and contains no notebook yet
+- `outputs/phase_03/` exists and contains no scientific outputs
+- No conflicting Phase 3 artifacts were found
+- Repository is ready for user-written and user-run Colab EDA
+
+## Phase 3 completed work
+
+### Part 1 — Dataset overview and target-distribution EDA
+
+- Status: COMPLETE — PASS
+- Frozen primary population confirmed at 8,324 station-days across 276 stations
+- Target, predictor and metadata alignment confirmed through `row_id`
+- Dataset overview and target summary persisted and read back successfully
+- Target-distribution figure persisted as a valid PNG
+- Findings distinguish observations from hypotheses and retain all unusual values
+- Notebook contains no execution errors, model fitting, random splitting or SHAP analysis
+- Required outputs:
+  - `outputs/phase_03/part_01_dataset_overview.csv`
+  - `outputs/phase_03/part_01_target_distribution_summary.csv`
+  - `outputs/phase_03/part_01_target_distribution.png`
+  - `outputs/phase_03/part_01_findings.md`
+
+### Part 2 — Primary predictor distributions and data characteristics
+
+- Status: COMPLETE — PASS
+- Persisted matrix matches the five frozen primary predictor definitions exactly
+- All 8,324 rows are aligned, complete and finite
+- Predictor summary contains marginal statistics and statistical-tail diagnostics
+- Figure shows both central distribution views and full observed ranges
+- Findings retain every observation and defer preprocessing decisions
+- Notebook contains no execution errors, model fitting, random splitting or SHAP analysis
+- Required outputs:
+  - `outputs/phase_03/part_02_predictor_distribution_summary.csv`
+  - `outputs/phase_03/part_02_predictor_distributions.png`
+  - `outputs/phase_03/part_02_findings.md`
+
+### Part 3 — Station sampling coverage and dissolved-oxygen variation
+
+- Status: COMPLETE — PASS
+- Station summary contains 276 unique stations and reconciles to all 8,324 rows
+- Station sampling ranges from 1 to 167 observations with strongly unequal coverage
+- Part 1 lower and upper statistical tails reconcile to 359 and 138 observations
+- Station IDs are retained only for descriptive grouping and audit
+- Figure and findings preserve sparse stations and avoid causal station claims
+- Notebook contains no execution errors, model fitting, random splitting or SHAP analysis
+- Required outputs:
+  - `outputs/phase_03/part_03_station_summary.csv`
+  - `outputs/phase_03/part_03_station_coverage_and_target_variation.png`
+  - `outputs/phase_03/part_03_findings.md`
+
+### Part 4 — Annual temporal coverage and dissolved-oxygen structure
+
+- Status: COMPLETE — PASS
+- Annual summary covers every year from 2000 through 2021
+- Station-day and equal-station-year views are reported separately
+- Station-year table contains 1,354 unique keys and reconciles to all 8,324 rows
+- Annual lower and upper statistical tails reconcile to 359 and 138 observations
+- Findings document the 2020–2021 monitoring-regime change without causal attribution
+- Notebook contains no execution errors, model fitting, trend testing, random splitting or SHAP analysis
+- Required outputs:
+  - `outputs/phase_03/part_04_annual_summary.csv`
+  - `outputs/phase_03/part_04_station_year_summary.csv`
+  - `outputs/phase_03/part_04_annual_target_and_coverage.png`
+  - `outputs/phase_03/part_04_findings.md`
+
+### Part 5 — Calendar-month and seasonal dissolved-oxygen structure
+
+- Status: COMPLETE — PASS
+- Monthly summary covers all 12 months and reconciles to all 8,324 rows
+- All 264 possible year-month combinations are represented, with strongly unequal coverage
+- Station-year-month table contains 6,125 unique keys
+- Seasonal mapping follows the documented India Meteorological Department convention
+- Seasonal summaries retain the all-India mapping limitation and avoid causal claims
+- Notebook contains no execution errors, model fitting, random splitting or SHAP analysis
+- Required outputs:
+  - `outputs/phase_03/part_05_monthly_summary.csv`
+  - `outputs/phase_03/part_05_station_year_month_summary.csv`
+  - `outputs/phase_03/part_05_seasonal_summary.csv`
+  - `outputs/phase_03/part_05_monthly_and_seasonal_structure.png`
+  - `outputs/phase_03/part_05_findings.md`
+
+### Part 6 — Supplementary drainage-region coverage and dissolved-oxygen differences
+
+- Status: COMPLETE — PASS
+- Summary contains 11 named drainage regions plus one explicit missing-metadata category
+- Region totals reconcile to all 8,324 station-days and 276 stations
+- Part 1 lower and upper statistical tails reconcile to 359 and 138 observations
+- Missing drainage-region metadata remain explicit for 1,297 station-days from 43 stations
+- Figure and findings qualify unequal station, row and temporal coverage and avoid causal regional claims
+- Notebook contains 57 executed code cells with no execution errors, model fitting, random splitting or SHAP analysis
+- Required outputs:
+  - `outputs/phase_03/part_06_drainage_region_summary.csv`
+  - `outputs/phase_03/part_06_drainage_region_variation.png`
+  - `outputs/phase_03/part_06_findings.md`
+
+### Part 7 — Predictor-target relationships and descriptive correlation structure
+
+- Status: COMPLETE — PASS
+- Predictor-target summary contains exactly the five frozen primary predictors with 8,324 paired observations each
+- Pearson and Spearman matrices contain only the target and five frozen primary predictors and are complete and symmetric
+- Descriptive quantile bins retain all 8,324 rows for every predictor and keep repeated values together
+- Figure shows central-density and full-range views without altering persisted feature values
+- Findings treat correlations as descriptive, retain nonlinear and tail uncertainty, and make no feature-selection decision
+- Notebook contains 62 executed code cells with no execution errors, model fitting, random splitting, search or SHAP import
+- Required outputs:
+  - `outputs/phase_03/part_07_predictor_target_summary.csv`
+  - `outputs/phase_03/part_07_correlation_matrix.csv`
+  - `outputs/phase_03/part_07_predictor_target_relationships.png`
+  - `outputs/phase_03/part_07_findings.md`
+
+### Part 8 — Low-dissolved-oxygen conditions and environmental synthesis
+
+- Status: COMPLETE — PASS
+- Reuses the persisted Part 1 lower statistical fence of 3.60 mg/L without creating a new target definition or ecological class
+- Predictor summary contains exactly the five frozen predictors and reconciles 359 lower-tail plus 7,965 remaining station-days to 8,324
+- Predictor-bin table contains 49 tied-value-preserving bins and reconciles every predictor to 8,324 rows and 359 lower-tail observations
+- Figure and findings integrate station, temporal, seasonal, regional and predictor contexts without causal or regulatory claims
+- No observation was removed, transformed, capped or relabelled
+- Notebook contains 68 executed code cells with no execution errors, model fitting, random splitting, search or SHAP import
+- Frozen Phase 2 data, outputs, notebook and handoff show no Git changes
+- Required outputs:
+  - `outputs/phase_03/part_08_low_do_predictor_summary.csv`
+  - `outputs/phase_03/part_08_low_do_prevalence_by_predictor_bin.csv`
+  - `outputs/phase_03/part_08_low_do_conditions.png`
+  - `outputs/phase_03/part_08_findings.md`
+
+## Phase 3 closure
+
+- Status: CLOSED — PASS
+- Closure date: 2026-10-01
+- Final readiness record: `outputs/phase_03/phase_03_readiness_final.csv`
+- Handoff: `docs/handoffs/phase_03_handoff.md`
+- All 13 scientific areas in the Phase 3 contract are addressed
+- All Part 1–8 scientific artifacts are present, non-empty and internally consistent
+- Eight PNG figures are valid
+- The user-written notebook contains 68 executed code cells, zero unexecuted code cells and zero saved errors
+- No prohibited modelling, feature selection, random splitting, tuning or SHAP work was performed
+- Frozen Phase 2 artifacts remain unchanged
+- Phase 4 has not started

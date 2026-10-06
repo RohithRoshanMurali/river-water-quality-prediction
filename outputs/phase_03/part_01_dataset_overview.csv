@@ -1,0 +1,2 @@
+station_day_rows,monitoring_stations,unique_calendar_dates,earliest_date,latest_date,duplicate_station_date_rows,missing_target_values,missing_primary_feature_values,missing_latitude_values,missing_longitude_values,missing_drainage_region_values
+8324,276,968,2000-01-01,2021-12-07,0,0,0,0,0,1297
