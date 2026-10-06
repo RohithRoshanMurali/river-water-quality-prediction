@@ -1,0 +1,55 @@
+{
+  "experiment_id": "EXP_002",
+  "model_name": "Standardized Linear Regression",
+  "model_family": "linear_regression",
+  "target": "dissolved_oxygen_mg_l",
+  "features_used": [
+    "temperature_deg_c",
+    "ph",
+    "nitrate_n_mg_l",
+    "nitrite_n_mg_l",
+    "total_phosphorus_mg_l"
+  ],
+  "population_rows": 8324,
+  "population_stations": 276,
+  "validation_design": "Persisted five-fold station-grouped OOF",
+  "fold_assignment_source": "data/processed/fold_assignments.csv",
+  "pipeline": [
+    {
+      "step": "scaler",
+      "class": "sklearn.preprocessing.StandardScaler",
+      "parameters": {
+        "copy": true,
+        "with_mean": true,
+        "with_std": true
+      },
+      "fit_scope": "training fold only"
+    },
+    {
+      "step": "linear_regression",
+      "class": "sklearn.linear_model.LinearRegression",
+      "parameters": {
+        "copy_X": true,
+        "fit_intercept": true,
+        "n_jobs": null,
+        "positive": false
+      },
+      "fit_scope": "training fold only"
+    }
+  ],
+  "imputation": "none",
+  "feature_transformation": "none beyond fold-fitted standardization",
+  "tuning": "none",
+  "random_seed": null,
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "R2"
+  ],
+  "coefficient_artifact": "outputs/phase_04/experiments/EXP_002/standardized_coefficients.csv",
+  "software_versions": {
+    "python_scikit_learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3"
+  }
+}

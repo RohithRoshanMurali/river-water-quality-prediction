@@ -1,0 +1,2 @@
+experiment_id,model_name,validation_design,n_oof_rows,mae,rmse,r2
+EXP_004,XGBoost baseline,Frozen five-fold station-grouped OOF,8324,1.0452406361368858,1.4721654028914024,0.18906486726215144

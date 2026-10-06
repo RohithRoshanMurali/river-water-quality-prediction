@@ -1,0 +1,2 @@
+experiment_id,model_name,validation_design,n_oof_rows,mae,rmse,r2
+EXP_002,Standardized Linear Regression,Frozen five-fold station-grouped OOF,8324,1.0815166608896616,1.5639539356903749,0.0847898746912995

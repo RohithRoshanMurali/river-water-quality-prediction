@@ -1,0 +1,10 @@
+check_id,description,status
+P4-01,Registry contains exactly EXP_001 through EXP_005,PASS
+P4-02,All registry-linked artifacts exist,PASS
+P4-03,"All fold, pooled and OOF artifacts pass read-back checks",PASS
+P4-04,Every model specification preserves the frozen feature policy,PASS
+P4-05,Authoritative comparison contains five ranked experiments,PASS
+P4-06,EXP_004 selection is frozen and user-confirmed,PASS
+P4-07,Full-data primary model exists and its SHA-256 matches,PASS
+P4-08,Full-data training record matches the frozen population,PASS
+P4-09,"Target, predictors, population and folds remain frozen",PASS

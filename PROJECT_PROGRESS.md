@@ -3,16 +3,16 @@
 ## Current status
 
 Current phase:
-Phase 3 — Environmental Exploratory Analysis (CLOSED)
+Phase 4 — Baseline and Machine Learning Modelling (CLOSED)
 
 Current task:
-Phase 3 closure and handoff — COMPLETE
+Phase 4 closure and handoff — COMPLETE
 
 Last completed task:
-Phase 3 final repository audit, closure and handoff — COMPLETE (PASS)
+Phase 4 final modelling audit, model freeze and handoff — COMPLETE (PASS)
 
 Next task:
-Phase 4 remains NOT STARTED and requires a separately defined work context and first task.
+Phase 5 — Model Evaluation and Interpretation — NOT STARTED. Begin only after explicit user instruction.
 
 ## Phase status
 
@@ -20,7 +20,7 @@ Phase 0 — CLOSED
 Phase 1 — CLOSED
 Phase 2 — CLOSED
 Phase 3 — CLOSED
-Phase 4 — NOT STARTED
+Phase 4 — CLOSED
 Phase 5 — NOT STARTED
 Phase 6 — NOT STARTED
 
@@ -257,3 +257,40 @@ Random seed:
 - No prohibited modelling, feature selection, random splitting, tuning or SHAP work was performed
 - Frozen Phase 2 artifacts remain unchanged
 - Phase 4 has not started
+
+## Phase 4 completed work
+
+- Status: CLOSED — PASS
+- Closure date: 2026-10-06
+- Frozen primary population retained at 8,324 station-days and 276 stations
+- Frozen target, five predictors and station-grouped folds retained unchanged
+- EXP_001: training-fold mean baseline
+- EXP_002: fold-standardized Linear Regression
+- Ridge skipped because coefficient stability and generalization behaviour
+  did not justify shrinkage
+- EXP_003: Random Forest baseline
+- EXP_004: XGBoost baseline
+- EXP_005: limited nested XGBoost depth tuning
+- Further tuning stopped because EXP_005 did not improve outer OOF performance
+- User-confirmed primary model: EXP_004 — XGBoost baseline
+- Primary pooled OOF MAE: 1.045241 mg/L
+- Primary pooled OOF RMSE: 1.472165 mg/L
+- Primary pooled OOF R²: 0.189065
+- Primary pooled OOF Spearman: 0.412301
+- Full-data primary model saved in native XGBoost format and reload-verified
+- All nine final readiness checks passed
+- Notebook contains no unexecuted saved code cells or saved errors
+- No SHAP, final environmental interpretation, full robustness analysis,
+  target change, predictor deletion or random observation split performed
+
+### Authoritative Phase 4 paths
+
+- `notebooks/phase_04_modeling/01_baseline_and_machine_learning_modelling.ipynb`
+- `outputs/phase_04/experiment_registry.csv`
+- `outputs/phase_04/model_comparison.csv`
+- `outputs/phase_04/modelling_decisions.md`
+- `outputs/phase_04/primary_model_selection.json`
+- `outputs/phase_04/phase_04_readiness_final.csv`
+- `outputs/phase_04/primary_model/EXP_004_full_data_model.ubj`
+- `docs/handoffs/phase_04_handoff.md`
+

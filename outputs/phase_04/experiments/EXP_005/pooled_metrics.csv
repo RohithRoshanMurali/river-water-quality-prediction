@@ -1,0 +1,2 @@
+experiment_id,model_name,validation_design,n_oof_rows,mae,rmse,r2
+EXP_005,Nested-tuned XGBoost,Frozen five-fold station-grouped nested OOF,8324,1.0464047181414962,1.4748162299260559,0.18614184770012598

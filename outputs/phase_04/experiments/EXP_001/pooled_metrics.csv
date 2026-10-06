@@ -1,0 +1,2 @@
+experiment_id,model_name,validation_design,n_oof_rows,mae,rmse,r2
+EXP_001,Training-fold mean baseline,Frozen five-fold station-grouped OOF,8324,1.157886029899281,1.6358788810542888,-0.0013253086184961127

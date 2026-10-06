@@ -1,0 +1,2 @@
+experiment_id,model_name,validation_design,n_oof_rows,mae,rmse,r2
+EXP_003,Random Forest baseline,Frozen five-fold station-grouped OOF,8324,1.0486196238100118,1.4802939156508752,0.18008504138349835

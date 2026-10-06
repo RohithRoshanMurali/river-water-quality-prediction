@@ -1,0 +1,35 @@
+{
+  "experiment_id": "EXP_001",
+  "model_name": "Training-fold mean baseline",
+  "model_family": "naive_baseline",
+  "prediction_rule": "For each fold, predict mean(y_train) for every validation row.",
+  "target": "dissolved_oxygen_mg_l",
+  "features_used": [],
+  "eligible_primary_features": [
+    "temperature_deg_c",
+    "ph",
+    "nitrate_n_mg_l",
+    "nitrite_n_mg_l",
+    "total_phosphorus_mg_l"
+  ],
+  "population_rows": 8324,
+  "population_stations": 276,
+  "validation_design": "Persisted five-fold station-grouped OOF",
+  "fold_assignment_source": "data/processed/fold_assignments.csv",
+  "fold_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "preprocessing": "none",
+  "imputation": "none",
+  "tuning": "none",
+  "random_seed": null,
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "R2"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "phase": "Phase 4 \u2014 Baseline and Machine Learning Modelling",
+  "selection_status": "frozen",
+  "user_confirmed": true,
+  "confirmed_at": "2026-10-06T17:27:27.897439+05:30",
+  "primary_experiment_id": "EXP_004",
+  "primary_model_name": "XGBoost baseline",
+  "model_family": "xgboost",
+  "pooled_oof_metrics": {
+    "mae": 1.0452406361368858,
+    "rmse": 1.4721654028914024,
+    "r2": 0.1890648672621514,
+    "spearman": 0.4123014443794279
+  },
+  "fold_variability": {
+    "mae_std": 0.1565764857083325,
+    "rmse_std": 0.23383651360061602,
+    "r2_std": 0.044065364976429294
+  },
+  "mean_r2_generalization_gap": 0.17820879092019307,
+  "selection_rationale": [
+    "Best pooled MAE among authoritative experiments.",
+    "Best pooled RMSE among authoritative experiments.",
+    "Best pooled R2 among authoritative experiments.",
+    "Substantially less overfitting than Random Forest.",
+    "Limited nested tuning did not improve outer-fold performance."
+  ],
+  "important_qualification": "Predictive performance remains modest and does not support causal or final environmental interpretation.",
+  "compared_experiment_ids": [
+    "EXP_004",
+    "EXP_005",
+    "EXP_003",
+    "EXP_002",
+    "EXP_001"
+  ],
+  "model_specification_path": "outputs/phase_04/experiments/EXP_004/model_specification.json",
+  "fold_metrics_path": "outputs/phase_04/experiments/EXP_004/fold_metrics.csv",
+  "pooled_metrics_path": "outputs/phase_04/experiments/EXP_004/pooled_metrics.csv",
+  "oof_predictions_path": "outputs/phase_04/experiments/EXP_004/oof_predictions.csv",
+  "comparison_path": "outputs/phase_04/model_comparison.csv",
+  "frozen_scientific_state": {
+    "target": "dissolved_oxygen_mg_l",
+    "features": [
+      "temperature_deg_c",
+      "ph",
+      "nitrate_n_mg_l",
+      "nitrite_n_mg_l",
+      "total_phosphorus_mg_l"
+    ],
+    "rows": 8324,
+    "stations": 276,
+    "validation": "Persisted deterministic five-fold grouping by site_id"
+  },
+  "full_data_model_artifact_path": "outputs/phase_04/primary_model/EXP_004_full_data_model.ubj",
+  "full_data_training_record_path": "outputs/phase_04/primary_model/training_record.json",
+  "full_data_model_sha256": "f93057f2e25326b6ae48877ffdab697445aa9f32e6d27b31d97a24b3cf085025"
+}
