@@ -1,0 +1,4 @@
+phosphorus_context,station_days,phosphorus_minimum_mg_l,phosphorus_median_mg_l,phosphorus_maximum_mg_l,nitrite_median_mg_l,mean_nitrite_shap_mg_l,median_nitrite_shap_mg_l,mean_absolute_nitrite_shap_mg_l,negative_nitrite_shap_fraction
+Low phosphorus (≤Q1),2082,0.001,0.003,0.0135,0.012,-0.0873618174075657,0.032410476356744766,0.1648272872253921,0.3967339097022094
+Middle phosphorus (Q1–Q3),4166,0.01375,0.05,0.15,0.03,0.024475872855056674,0.040856389328837395,0.07729431136558464,0.18506961113778206
+High phosphorus (>Q3),2076,0.151,0.35,30.9,0.13,0.06283706779431528,0.031463174149394035,0.1608705036500701,0.3492292870905588

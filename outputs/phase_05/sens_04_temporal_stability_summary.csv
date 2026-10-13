@@ -1,0 +1,5 @@
+comparison_role,training_population,evaluation_period,station_days,stations,mae_mg_l,rmse_mg_l,r2,spearman
+Authoritative primary OOF restricted to period,All years at training-fold stations,2000–2019,5932,231,1.0001171930180315,1.4106797004963356,0.19997038962121305,0.4241796738505904
+SENS-04 pre-2020-trained OOF,2000–2019 only at training-fold stations,2000–2019,5932,231,1.0020839744533787,1.4060571663187846,0.2052048948298114,0.4263771497481726
+Authoritative primary OOF restricted to period,All years at training-fold stations,2020–2021,2392,144,1.1571437567811347,1.6145737617418559,0.15677477842480025,0.3627422646740877
+SENS-04 pre-2020-trained OOF,2000–2019 only at training-fold stations,2020–2021,2392,144,1.289728869124001,1.7823402861009972,-0.02756441056141501,0.20083853377360092

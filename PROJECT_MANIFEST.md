@@ -6,7 +6,7 @@ Repository root:
 `/content/drive/MyDrive/My_Projects/Repositories/river-water-quality-prediction`
 
 Current phase:
-Phase 4 — Baseline and Machine Learning Modelling (CLOSED)
+Phase 5 — Model Evaluation, Error Analysis, Explainability, Robustness and Environmental Interpretation (CLOSED)
 
 Phase 2 status:
 CLOSED
@@ -17,6 +17,9 @@ CLOSED
 Phase 4 status:
 CLOSED
 
+Phase 5 status:
+CLOSED
+
 Completed Phase 2 notebook:
 `notebooks/phase_02_data_preparation/01_build_analysis_ready_dataset.ipynb`
 
@@ -25,6 +28,9 @@ Completed Phase 3 notebook:
 
 Completed Phase 4 notebook:
 `notebooks/phase_04_modeling/01_baseline_and_machine_learning_modelling.ipynb`
+
+Completed Phase 5 notebook:
+`notebooks/phase_05_model_evaluation/01_model_evaluation_and_interpretation.ipynb`
 
 Primary dataset:
 GRQA v1.4
@@ -123,15 +129,21 @@ Random seed:
 - `outputs/phase_04/phase_04_readiness_final.csv`
 - `docs/handoffs/phase_04_handoff.md`
 - `notebooks/phase_04_modeling/01_baseline_and_machine_learning_modelling.ipynb`
+- `outputs/phase_05/frozen_oof_validation_check.csv`
+- `outputs/phase_05/phase_05_readiness_final.csv`
+- `outputs/phase_05/robustness_summary.csv`
+- `outputs/phase_05/environmental_interpretation_record.csv`
+- `docs/handoffs/phase_05_handoff.md`
+- `notebooks/phase_05_model_evaluation/01_model_evaluation_and_interpretation.ipynb`
 
 Last completed phase:
-Phase 4 — Baseline and Machine Learning Modelling
+Phase 5 — Model Evaluation, Error Analysis, Explainability, Robustness and Environmental Interpretation
 
 Current task:
-Phase 4 closure and handoff — COMPLETE
+Phase 5 closure and handoff — COMPLETE
 
 Next task:
-Phase 5 — Model Evaluation and Interpretation — NOT STARTED. Begin only after explicit user instruction.
+Phase 6 — NOT STARTED. Begin only after explicit user instruction.
 
 ## Authoritative Phase 4 result
 
@@ -145,14 +157,51 @@ Phase 5 — Model Evaluation and Interpretation — NOT STARTED. Begin only afte
 - Full-data native XGBoost model saved and reload-verified
 - No SHAP or final environmental interpretation performed
 
-## Known limitations and required later analyses
+## Authoritative Phase 5 result
 
-- Detection-limit information is unavailable in the selected subset.
-- GRQA flagged-record sensitivity remains required.
-- Predeclared suspicious-extreme sensitivity remains required.
-- pH method sensitivity remains required.
-- Pre/post-2020 temporal stability sensitivity remains required.
-- NH4N and COD comparisons must report performance and population changes.
+Closure date:
+2026-10-13
+
+Frozen primary model:
+EXP_004 — XGBoost baseline
+
+Authoritative unseen-station OOF performance:
+
+- MAE: 1.045241 mg/L
+- RMSE: 1.472165 mg/L
+- R²: 0.189065
+- Spearman: 0.412301
+
+Primary evaluation findings:
+
+- Predictions reproduce 47.4% of the observed dissolved-oxygen standard deviation.
+- Central observed DO ranges are predicted substantially better than either tail.
+- The 359-row lower statistical tail has MAE 3.768 mg/L and is almost always overpredicted.
+- The 138-row upper statistical tail has MAE 3.712 mg/L and is always underpredicted.
+- Total phosphorus, temperature and pH have the largest global SHAP importance for the fitted model.
+- SHAP results are model attributions, not causal environmental effects.
+- All approved SENS-01 through SENS-05 analyses are complete.
+- Pre-2020-only training transfers poorly to the 2020–2021 monitoring population.
+- COD and NH4N add predictive information on reduced-coverage populations.
+
+Final Phase 5 readiness:
+
+- Ten final readiness checks passed.
+- One canonical Phase 5 notebook is preserved with zero saved error outputs.
+- EXP_004 remains frozen and unchanged.
+- No fold was regenerated and no Phase 5 tuning was performed.
+
+## Known limitations after Phase 5
+
+- Overall unseen-station performance remains modest.
+- Predictions are compressed toward the population centre.
+- Low- and high-DO extremes are poorly reproduced.
+- Predictive performance varies across stations, periods and environmental contexts.
+- Temporal transfer to the expanded 2020–2021 monitoring population is fragile.
 - Drainage-region metadata remain incomplete and supplementary.
+- Secondary NH4N and COD feature sets cover smaller and different populations.
+- Detection-limit information is unavailable in the selected subset.
+- Hydrology, flow, organic loading, channel structure, weather, local pollution inputs and other station characteristics were not jointly tested.
+- No specific missing driver or causal mechanism has been established.
 
-Phase 5 and later work must load persisted Phase 2 artifacts and must not repeat raw-data cleaning unless a genuine Phase 2 error is discovered and documented.
+Phase 6 and later work must load persisted Phase 2 through Phase 5 artifacts and must not repeat raw-data cleaning, fold construction, model selection or tuning unless a genuine methodological error is discovered and documented.

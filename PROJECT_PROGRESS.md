@@ -3,16 +3,16 @@
 ## Current status
 
 Current phase:
-Phase 4 — Baseline and Machine Learning Modelling (CLOSED)
+Phase 5 — Model Evaluation, Error Analysis, Explainability, Robustness and Environmental Interpretation (CLOSED)
 
 Current task:
-Phase 4 closure and handoff — COMPLETE
+Phase 5 closure and handoff — COMPLETE
 
 Last completed task:
-Phase 4 final modelling audit, model freeze and handoff — COMPLETE (PASS)
+Phase 5 final scientific audit, notebook validation and handoff — COMPLETE (PASS)
 
 Next task:
-Phase 5 — Model Evaluation and Interpretation — NOT STARTED. Begin only after explicit user instruction.
+Phase 6 — NOT STARTED. Begin only after explicit user instruction.
 
 ## Phase status
 
@@ -21,7 +21,7 @@ Phase 1 — CLOSED
 Phase 2 — CLOSED
 Phase 3 — CLOSED
 Phase 4 — CLOSED
-Phase 5 — NOT STARTED
+Phase 5 — CLOSED
 Phase 6 — NOT STARTED
 
 ## Frozen scientific state
@@ -78,13 +78,20 @@ Random seed:
 - Target, metadata and four feature matrices persisted and read-back validated
 - No modelling, feature selection, tuning or SHAP performed
 
-## Required later sensitivity analyses
+## Phase 5 sensitivity completion
 
-- flagged-record exclusion sensitivity
-- predeclared suspicious-extreme sensitivity
-- pH method sensitivity
-- pre/post-2020 temporal stability sensitivity
-- NH4N and COD secondary feature-set comparison with population reporting
+All approved Phase 1 and Phase 2 sensitivity requirements were completed in Phase 5:
+
+- GRQA flagged-record exclusion — COMPLETE
+- predeclared suspicious-extreme exclusion — COMPLETE
+- pH method sensitivity — COMPLETE
+- pre/post-2020 temporal stability — COMPLETE
+- exclusion of 2020–2021 from model training — COMPLETE
+- NH4N secondary feature-set comparison — COMPLETE
+- COD secondary feature-set comparison — COMPLETE
+- NH4N plus COD secondary feature-set comparison — COMPLETE
+
+Every refitted comparison retained the existing station folds and frozen EXP_004 parameters. Population and station changes were reported for all secondary feature sets.
 
 ## Phase 3 entry conditions
 
@@ -293,4 +300,74 @@ Random seed:
 - `outputs/phase_04/phase_04_readiness_final.csv`
 - `outputs/phase_04/primary_model/EXP_004_full_data_model.ubj`
 - `docs/handoffs/phase_04_handoff.md`
+
+## Phase 5 completed work
+
+### Part 1 — Frozen model and OOF integrity
+
+- Status: COMPLETE — PASS
+- EXP_004 identity, parameters, checksum and feature order verified
+- Exactly one authoritative OOF prediction for each of 8,324 rows
+- All 276 stations belong to exactly one persisted validation fold
+- Pooled and fold-specific metrics reproduce Phase 4
+
+### Part 2 — Error analysis
+
+- Status: COMPLETE — PASS
+- Pooled OOF MAE: 1.045241 mg/L
+- Pooled OOF RMSE: 1.472165 mg/L
+- Pooled OOF R²: 0.189065
+- Predictions reproduce only 47.4% of the observed target standard deviation
+- Central DO ranges are predicted substantially better than either tail
+- The lower statistical tail contains 359 rows with MAE 3.768 mg/L
+- The upper statistical tail contains 138 rows with MAE 3.712 mg/L
+- No high-error observation was deleted
+
+### Part 3 — Descriptive subgroup evaluation
+
+- Status: COMPLETE — PASS
+- Station, year, monitoring period, season, drainage-region and monitoring-coverage summaries persisted
+- Subgroup results are explicitly descriptive rather than causal
+- Sparse groups and incomplete drainage metadata remain qualified
+
+### Part 4 — Frozen-model SHAP interpretation
+
+- Status: COMPLETE — PASS
+- SHAP calculated for all 8,324 rows and exactly five frozen predictors
+- Additivity checked against frozen-model output
+- Global reliance ranks total phosphorus, temperature and pH highest
+- Selected dependence patterns document nonlinearity
+- Phase 3 associations and Phase 5 model attributions are explicitly separated
+
+### Part 5 — Required robustness and sensitivity
+
+- Status: COMPLETE — PASS
+- SENS-01 through SENS-05 completed using existing station folds
+- GRQA, extreme-value and pH-method refitting effects are small on identical populations
+- Pre-2020-only training transfers poorly to 2020–2021
+- NH4N adds modest predictive information on its available population
+- COD adds a larger fold-consistent improvement on its available population
+- Secondary feature sets are not compared as though their populations were identical
+
+### Part 6 — Environmental synthesis
+
+- Status: COMPLETE — PASS
+- The model captures real but modest unseen-station predictive signal
+- Low-DO observations are systematically difficult and overpredicted
+- High-DO observations are also poorly reproduced and underpredicted
+- Predictions are compressed toward the population centre
+- Observation, association, prediction, attribution, mechanism hypothesis and causation remain separated
+- Possible missing drivers remain hypotheses rather than established explanations
+
+## Phase 5 closure
+
+- Status: CLOSED — PASS
+- Closure date: 2026-10-13
+- Final readiness record: `outputs/phase_05/phase_05_readiness_final.csv`
+- Handoff: `docs/handoffs/phase_05_handoff.md`
+- Notebook: `notebooks/phase_05_model_evaluation/01_model_evaluation_and_interpretation.ipynb`
+- Ten final readiness checks passed
+- Notebook contains one canonical file and zero saved error outputs
+- EXP_004 remains frozen and unchanged
+- Phase 6 has not started
 

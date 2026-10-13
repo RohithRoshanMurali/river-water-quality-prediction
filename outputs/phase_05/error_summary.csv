@@ -1,0 +1,32 @@
+statistic,value,unit,meaning
+station_days,8324.0,count,Number of authoritative OOF observations
+stations,276.0,count,Number of previously unseen validation stations across folds
+mean_residual,-0.0228927517799962,mg/L,Average observed minus predicted; positive means underprediction
+median_residual,0.0343196392059326,mg/L,Median observed minus predicted
+residual_standard_deviation,1.4720758227163495,mg/L,Sample standard deviation of signed OOF residuals
+residual_05th_percentile,-2.403971999168396,mg/L,Lower signed-residual tail
+residual_25th_percentile,-0.7165429592132571,mg/L,First quartile of signed residuals
+residual_75th_percentile,0.7748656511306766,mg/L,Third quartile of signed residuals
+residual_95th_percentile,2.1905927038192736,mg/L,Upper signed-residual tail
+minimum_residual,-7.345106086730957,mg/L,Largest signed overprediction
+maximum_residual,13.016819953918455,mg/L,Largest signed underprediction
+mae,1.0452406361368858,mg/L,Mean absolute OOF error
+median_absolute_error,0.7476885604858396,mg/L,Median absolute OOF error
+absolute_error_75th_percentile,1.3900558233261109,mg/L,75% of absolute errors are at or below this value
+absolute_error_90th_percentile,2.282116432189941,mg/L,90% of absolute errors are at or below this value
+absolute_error_95th_percentile,3.182126539230344,mg/L,95% of absolute errors are at or below this value
+maximum_absolute_error,13.016819953918455,mg/L,Largest absolute OOF error
+rmse,1.4721654028914024,mg/L,Root mean squared OOF error
+observed_mean,6.683927438731379,mg/L,Mean observed dissolved oxygen
+predicted_mean,6.706820190511375,mg/L,Mean OOF-predicted dissolved oxygen
+observed_standard_deviation,1.63489414175984,mg/L,Observed target spread
+predicted_standard_deviation,0.7745189476991468,mg/L,OOF prediction spread
+predicted_to_observed_sd_ratio,0.47374256712757906,ratio,Values below 1 indicate a compressed prediction spread
+observed_minimum,0.01,mg/L,Minimum observed dissolved oxygen
+observed_maximum,20.0,mg/L,Maximum observed dissolved oxygen
+predicted_minimum,1.9865912199020384,mg/L,Minimum OOF prediction
+predicted_maximum,9.558361053466797,mg/L,Maximum OOF prediction
+pooled_oof_calibration_intercept,0.5026248468972823,mg/L,Intercept from observed versus predicted OOF values
+pooled_oof_calibration_slope,0.9216442988257286,slope,A value above 1 can indicate under-dispersed predictions
+observed_predicted_pearson,0.4366221361041969,correlation,Linear association between observed and OOF-predicted values
+residual_predicted_pearson,-0.04122612047777595,correlation,Linear residual structure across the prediction range

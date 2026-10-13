@@ -1,0 +1,31 @@
+category,check,observed,expected,tolerance,status,evidence_source
+model_identity,primary experiment,EXP_004,EXP_004,exact,PASS,primary_model_selection.json
+model_identity,primary model name,XGBoost baseline,XGBoost baseline,exact,PASS,primary_model_selection.json
+model_identity,estimator class,xgboost.XGBRegressor,xgboost.XGBRegressor,exact,PASS,EXP_004/model_specification.json
+model_identity,selection is frozen and user-confirmed,"('frozen', True)","('frozen', True)",exact,PASS,primary_model_selection.json
+model_identity,frozen parameters,"{'n_estimators': 400, 'learning_rate': 0.03, 'max_depth': 3, 'min_child_weight': 5, 'subsample': 0.8, 'colsample_bytree': 0.8, 'reg_alpha': 0.0, 'reg_lambda': 1.0, 'objective': 'reg:squarederror', 'eval_metric': 'rmse', 'tree_method': 'hist', 'random_state': 42, 'n_jobs': -1}","{'n_estimators': 400, 'learning_rate': 0.03, 'max_depth': 3, 'min_child_weight': 5, 'subsample': 0.8, 'colsample_bytree': 0.8, 'reg_alpha': 0.0, 'reg_lambda': 1.0, 'objective': 'reg:squarederror', 'eval_metric': 'rmse', 'tree_method': 'hist', 'random_state': 42, 'n_jobs': -1}",exact,PASS,training_record.json and model_specification.json
+model_identity,full-data model SHA-256,f93057f2e25326b6ae48877ffdab697445aa9f32e6d27b31d97a24b3cf085025,f93057f2e25326b6ae48877ffdab697445aa9f32e6d27b31d97a24b3cf085025,exact,PASS,saved UBJSON model and primary_model_selection.json
+performance_provenance,authoritative performance source,outputs/phase_04/experiments/EXP_004/oof_predictions.csv,outputs/phase_04/experiments/EXP_004/oof_predictions.csv,exact,PASS,training_record.json
+scientific_inputs,target,dissolved_oxygen_mg_l,dissolved_oxygen_mg_l,exact,PASS,training_record.json
+scientific_inputs,ordered primary features,"['temperature_deg_c', 'ph', 'nitrate_n_mg_l', 'nitrite_n_mg_l', 'total_phosphorus_mg_l']","['temperature_deg_c', 'ph', 'nitrate_n_mg_l', 'nitrite_n_mg_l', 'total_phosphorus_mg_l']",exact,PASS,training_record.json and primary_feature_matrix.parquet
+population,OOF rows,8324,8324,exact,PASS,EXP_004/oof_predictions.csv
+population,stations,276,276,exact,PASS,station_metadata.csv
+population,exactly one OOF prediction per row,[1],[1],exact,PASS,EXP_004/oof_predictions.csv
+alignment,OOF target equals persisted target,True,True,exact,PASS,oof_predictions.csv and target.csv
+alignment,OOF fold equals persisted fold,True,True,exact,PASS,oof_predictions.csv and fold_assignments.csv
+alignment,station identity agrees,True,True,exact,PASS,fold_assignments.csv and station_metadata.csv
+fold_integrity,five frozen fold IDs,"[0, 1, 2, 3, 4]","[0, 1, 2, 3, 4]",exact,PASS,oof_predictions.csv
+fold_integrity,one validation fold per station,1,1,exact,PASS,oof_predictions.csv and station_metadata.csv
+fold_integrity,fold row-count range,"(1664, 1665)","(1664, 1665)",exact,PASS,oof_predictions.csv
+fold_integrity,fold station-count range,"(55, 56)","(55, 56)",exact,PASS,oof_predictions.csv and station_metadata.csv
+prediction_integrity,finite OOF values,True,True,exact,PASS,EXP_004/oof_predictions.csv
+prediction_integrity,residual equals observed minus predicted,1.7763568394002505e-15,0.0,absolute tolerance 1e-12,PASS,EXP_004/oof_predictions.csv
+pooled_oof_metrics,mae,1.0452406361368858,1.0452406361368858,absolute tolerance 1e-12,PASS,recomputed from EXP_004/oof_predictions.csv
+pooled_oof_metrics,rmse,1.4721654028914022,1.4721654028914024,absolute tolerance 1e-12,PASS,recomputed from EXP_004/oof_predictions.csv
+pooled_oof_metrics,r2,0.18906486726215166,0.1890648672621514,absolute tolerance 1e-12,PASS,recomputed from EXP_004/oof_predictions.csv
+pooled_oof_metrics,spearman,0.4123014443794279,0.4123014443794279,absolute tolerance 1e-12,PASS,recomputed from EXP_004/oof_predictions.csv
+fold_oof_metrics,fold 0,2.220446049250313e-16,0.0,metric absolute tolerance 1e-12,PASS,recomputed OOF metrics versus EXP_004/fold_metrics.csv
+fold_oof_metrics,fold 1,5.551115123125783e-17,0.0,metric absolute tolerance 1e-12,PASS,recomputed OOF metrics versus EXP_004/fold_metrics.csv
+fold_oof_metrics,fold 2,2.7755575615628914e-17,0.0,metric absolute tolerance 1e-12,PASS,recomputed OOF metrics versus EXP_004/fold_metrics.csv
+fold_oof_metrics,fold 3,2.220446049250313e-16,0.0,metric absolute tolerance 1e-12,PASS,recomputed OOF metrics versus EXP_004/fold_metrics.csv
+fold_oof_metrics,fold 4,0.0,0.0,metric absolute tolerance 1e-12,PASS,recomputed OOF metrics versus EXP_004/fold_metrics.csv

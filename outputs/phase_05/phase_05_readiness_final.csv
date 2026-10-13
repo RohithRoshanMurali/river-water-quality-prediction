@@ -1,0 +1,11 @@
+check_id,description,status,evidence
+P5-01,"Frozen EXP_004 identity, population, folds and OOF metrics verified",PASS,30 persisted checks; 30 PASS
+P5-02,Authoritative pooled OOF error analysis reconciles,PASS,"8,324 rows; 276 stations; MAE=1.045241; RMSE=1.472165"
+P5-03,Target-range and largest-error analyses are complete,PASS,"Range rows=8,324; top-1% error rows=84"
+P5-04,"Station, temporal, seasonal, regional and coverage summaries exist",PASS,5/5 subgroup artifacts present
+P5-05,Frozen-model SHAP outputs use all rows and five predictors,PASS,"SHAP rows=8,324; features=5; importance share=100.000000%"
+P5-06,All approved sensitivity analyses are consolidated,PASS,"9 comparisons covering ['SENS-01', 'SENS-02', 'SENS-03', 'SENS-04', 'SENS-05']"
+P5-07,Sensitivity OOF prediction artifacts are complete,PASS,"sens_01_grqa_exclusion_oof_predictions.csv: 5,241 | sens_02_extreme_exclusion_oof_predictions.csv: 8,175 | sens_03_ph_method_oof_predictions.csv: 27,868 | sens_04_pre2020_training_oof_predictions.csv: 8,324 | sens_05_secondary_feature_oof_predictions.csv: 25,498"
+P5-08,Required diagnostic and SHAP figures are valid PNG files,PASS,5/5 figures valid
+P5-09,Environmental interpretation record preserves evidence boundaries,PASS,16 structured interpretation statements
+P5-10,One clean canonical Phase 5 notebook is preserved,PASS,41 code cells; 0 saved errors; 1 notebook file
