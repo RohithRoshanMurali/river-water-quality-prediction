@@ -1,61 +1,45 @@
 # River Water Quality Prediction
 
-A machine learning study of **same-day dissolved oxygen (DO) in Indian rivers**. The project tests how well routinely measured water-quality variables predict DO at monitoring stations excluded from model training.
+This project asks a simple question: **How well do routine water tests estimate dissolved oxygen at river monitoring stations the model has never seen?**
 
-The selected XGBoost model achieved **1.045 mg/L mean absolute error (MAE)** and **R² = 0.189** across **8,324 station-days at 276 stations**. Performance was strongest near the centre of the observed range. The model usually overestimated low DO and underestimated high DO.
+Dissolved oxygen is the oxygen in water that fish and other aquatic organisms need. We used water measurements taken on the same day as the oxygen reading to see how closely a model could estimate it.
 
-**Project status:** Phases 0–5 are complete. Phase 5 closed on 13 October 2026. Phase 6 has yet to start. [Project manifest](PROJECT_MANIFEST.md) · [Detailed progress log](PROJECT_PROGRESS.md)
+**The main result:** Our best model, XGBoost, was off by about **1.05 mg/L on average** at test stations. A simple model that always predicted the training average was off by **1.16 mg/L**. XGBoost improved on that baseline, but it still struggled with the lowest and highest oxygen readings. [Full model comparison](outputs/phase_04/model_comparison.csv)
 
-## Data and validation
+## What data did we use?
 
-| Item | Study design |
-| --- | --- |
-| Source | Global River Water Quality Archive (GRQA) v1.4, GEMSTAT India records, 2000–2021 |
-| Analysis unit | One station on one calendar date, using the median for repeated measurements of each parameter |
-| Target | Dissolved oxygen in mg/L |
-| Primary predictors | Water temperature, pH, nitrate-N, nitrite-N, and total phosphorus |
-| Secondary predictors | Ammonium-N (NH₄-N) and chemical oxygen demand (COD), tested on subsets with matching measurements |
-| Validation | Five fixed GroupKFold splits by station. Each station appears in one validation fold. Station IDs, dates, coordinates, and quality-control fields stay out of the model inputs. |
-| Scoring | Pooled out-of-fold (OOF) predictions, one per station-day. MAE, RMSE, R², and Spearman correlation. |
+We used Indian river records from **GEMSTAT**, published in the Global River Water Quality Archive (GRQA) v1.4. The main dataset contains **8,324 daily records from 276 monitoring stations** between **2000 and 2021**.
 
-The primary analysis retained flagged and unusual measurements. Phase 5 tested how excluding them affected performance. [Data registry](docs/data_registry.csv) · [Data preparation handoff](docs/handoffs/phase_02_handoff.md) · [Saved station folds](data/processed/station_fold_assignments.csv)
+The model used five measurements: water temperature, pH, nitrate-N, nitrite-N, and total phosphorus. Each row represents one station on one day. When a station had several readings for the same measurement on the same day, we used the middle value (median). [Data registry](docs/data_registry.csv) · [GRQA v1.4 release](https://zenodo.org/records/15335450)
 
-## Completed work
+## How did we test it?
 
-| Phase | What we did | Records |
+We split the stations into five groups. For each round, we trained on four groups and tested on the fifth. All records from any one station stayed together. Every model used the same groups, so the comparison tested how well each model worked at new stations. [Saved station groups](data/processed/station_fold_assignments.csv)
+
+## What did we do?
+
+| Phase | Work completed | Details |
 | --- | --- | --- |
-| 0 · Research design | Defined the prediction question, screened candidate datasets, selected GRQA/GEMSTAT India, and set the unseen-station validation goal. | [Research plan](docs/phase_00_research_plan.md) · [Handoff](docs/handoffs/phase_00_handoff.md) |
-| 1 · Data audit | Checked schemas, units, missingness, repeated measurements, quality flags, extreme values, and station coverage. Documented pH method differences, unavailable detection-limit information, and the 2020–2021 monitoring shift. | [Handoff](docs/handoffs/phase_01_handoff.md) · [Approved decisions](outputs/phase_01/phase_01_scientific_decisions_approved.md) |
-| 2 · Data preparation | Built the station-day dataset, saved the target, feature matrices and metadata, and verified row alignment, group separation, and leakage controls. | [Handoff](docs/handoffs/phase_02_handoff.md) · [Leakage audit](outputs/phase_02/leakage_audit.csv) |
-| 3 · Exploratory analysis | Examined DO and predictor distributions, sampling across stations and years, seasonal and drainage-region patterns, predictor relationships, and conditions associated with low DO. | [Handoff](docs/handoffs/phase_03_handoff.md) · [Analysis outputs](outputs/phase_03) |
-| 4 · Model comparison | Compared a training-fold mean, standardized linear regression, Random Forest, and two XGBoost configurations on identical folds. Selected the XGBoost baseline and verified that the saved full-data model reloads. | [Handoff](docs/handoffs/phase_04_handoff.md) · [Selection record](outputs/phase_04/primary_model_selection.md) |
-| 5 · Evaluation and interpretation | Reproduced the frozen OOF results, analysed subgroup and tail errors, calculated SHAP values for the full-data model, ran five sensitivity analyses, and passed all ten closure checks. | [Handoff](docs/handoffs/phase_05_handoff.md) · [Readiness checks](outputs/phase_05/phase_05_readiness_final.csv) |
+| 0 | Defined the research question and picked the dataset. | [Research plan](docs/handoffs/phase_00_handoff.md) |
+| 1 | Checked units, missing values, repeated readings, and unusual measurements. | [Data checks](docs/handoffs/phase_01_handoff.md) |
+| 2 | Built the daily dataset and saved the records and station groups used for testing. | [Data preparation](docs/handoffs/phase_02_handoff.md) |
+| 3 | Looked at how oxygen levels and sampling varied across stations, years, seasons, and river regions. | [Data exploration](docs/handoffs/phase_03_handoff.md) |
+| 4 | Compared five approaches, from a simple average to linear regression and tree-based models. Selected and saved XGBoost. | [Model selection](docs/handoffs/phase_04_handoff.md) |
+| 5 | Checked where the model made large errors, which measurements influenced its estimates, and how results changed under different data choices. | [Final evaluation](docs/handoffs/phase_05_handoff.md) |
 
-## Held-out-station results
+Phases 0–5 are complete. Phase 6 is pending. [Project progress](PROJECT_PROGRESS.md)
 
-All five experiments used the same 8,324 station-days and fixed station folds. Scores below pool the held-out predictions. [Full model comparison](outputs/phase_04/model_comparison.csv)
+## What did we learn?
 
-| Experiment | Model | MAE (mg/L) ↓ | RMSE (mg/L) ↓ | R² ↑ | Spearman ↑ |
-| --- | --- | ---: | ---: | ---: | ---: |
-| EXP_001 | Training-fold mean | 1.158 | 1.636 | −0.001 | −0.007 |
-| EXP_002 | Standardized linear regression | 1.082 | 1.564 | 0.085 | 0.363 |
-| EXP_003 | Random Forest baseline | 1.049 | 1.480 | 0.180 | 0.415 |
-| **EXP_004** | **XGBoost baseline (selected)** | **1.045** | **1.472** | **0.189** | **0.412** |
-| EXP_005 | XGBoost with nested depth tuning | 1.046 | 1.475 | 0.186 | 0.408 |
+- **Very low and very high readings were hard to estimate.** The model almost always estimated too high for the lowest group of oxygen readings and estimated too low for every reading in the highest group. The average error was about **3.8 mg/L** in the lowest group and **3.7 mg/L** in the highest. [Errors by oxygen range](outputs/phase_05/target_range_performance.csv)
+- **Three measurements influenced the model most.** Total phosphorus, temperature, and pH had the largest influence on the fitted model's estimates. What causes oxygen levels to change remains a separate scientific question. [Model interpretation](outputs/phase_05/shap_global_importance.csv)
+- **Performance dropped when the monitoring period changed.** Training only on data before 2020 raised the average error on 2020–2021 test records from **1.16 to 1.29 mg/L**. Using a different pH method or removing flagged or unusual readings made smaller differences when compared on the same records. [Sensitivity checks](outputs/phase_05/robustness_summary.csv)
+- **Extra water tests helped where they were available.** Ammonium and chemical oxygen demand improved estimates on the smaller sets of records with those measurements. [Extra measurement results](outputs/phase_05/sens_05_secondary_feature_comparison.csv)
 
-- **Errors at the extremes.** The standard deviation of predicted DO was 47.4% of the observed DO standard deviation. The model overpredicted 99.7% of the 359 lower-tail observations (MAE 3.768 mg/L) and underpredicted all 138 upper-tail observations (MAE 3.712 mg/L). [Prediction diagnostics](outputs/phase_05/observed_vs_predicted_and_residual_diagnostics.png) · [Error by DO range](outputs/phase_05/target_range_performance.csv)
-- **Model interpretation.** Total phosphorus, temperature, and pH had the largest mean absolute SHAP values in the full-data model. These values describe how the fitted model used those features. [SHAP summary](outputs/phase_05/shap_global_importance.csv) · [Beeswarm plot](outputs/phase_05/shap_beeswarm.png)
-- **Sensitivity checks.** Excluding flagged or unusual observations and changing the pH method caused small performance changes in matched comparisons. Training on pre-2020 data increased 2020–2021 held-out MAE from 1.157 to 1.290 mg/L. [Sensitivity results](outputs/phase_05/robustness_summary.csv)
-- **Additional predictors.** On matched subsets, adding NH₄-N reduced MAE by 0.028 mg/L across 4,991 station-days. Adding COD reduced MAE by 0.082 mg/L across 4,303 station-days. The joint variant reduced MAE by 0.094 mg/L across 3,455 station-days. [Feature-set comparison](outputs/phase_05/sens_05_secondary_feature_comparison.csv)
+Sampling varied across stations and years. The main model had only five inputs, so the study leaves open how much river flow, oxygen exchange with the air, and organic pollution might improve estimates. [Study limitations](PROJECT_MANIFEST.md)
 
-## Scope and limitations
+## Explore or rerun the project
 
-The primary scores describe same-day estimation at unseen GEMSTAT stations within the study population. Uneven monitoring coverage, a shift in station composition in 2020–2021, incomplete drainage labels, and errors at both DO extremes limit how far these results extend. Flow, reaeration, and organic loading are possible explanations for errors. Their effects remain untested in this study. [Environmental interpretation](outputs/phase_05/environmental_interpretation_record.csv)
-
-## Reproduction
-
-- **Review the results.** The repository includes the [processed data](data/processed), [saved folds](data/processed/fold_assignments.csv), [selected model's OOF predictions](outputs/phase_04/experiments/EXP_004/oof_predictions.csv), and [full-data XGBoost model](outputs/phase_04/primary_model/EXP_004_full_data_model.ubj).
-- **Rerun the analysis.** Open the notebooks in Google Colab, mount Google Drive, and point the notebook's repository path to your checkout. For the primary analysis, start with the processed data and saved folds. Install the base requirements and add `xgboost` for Phases 4–5 and `shap` for Phase 5. The pH-method sensitivity check also reads the raw `pH_GRQA.csv`. [Notebooks](notebooks) · [Base requirements](requirements.txt)
-- **Rebuild from source.** Download the GRQA v1.4 data and metadata. Place them under `data/raw/GRQA/` using the filenames and layout in the data registry. Run the dataset audit and preparation notebooks before the later phases. The raw GRQA files are Git-ignored. [GRQA v1.4 release](https://zenodo.org/records/15335450) · [Data registry](docs/data_registry.csv) · [Preparation notebook](notebooks/phase_02_data_preparation/01_build_analysis_ready_dataset.ipynb)
-
-Research choices and provenance are recorded in the [decision log](docs/decisions/decision_log.md) and [artifact registry](docs/artifact_registry.csv).
+- **Explore the results.** Start with the processed data, test predictions, and error plot. [Processed data](data/processed) · [Test predictions](outputs/phase_04/experiments/EXP_004/oof_predictions.csv) · [Error plot](outputs/phase_05/observed_vs_predicted_and_residual_diagnostics.png)
+- **Rerun the notebooks.** Open them in Google Colab, mount Google Drive, and set the project path to your copy of the repository. Use the saved data and station groups. Install the base packages, plus `xgboost` for Phases 4–5 and `shap` for Phase 5. The pH-method check also needs the original `pH_GRQA.csv`. [Notebooks](notebooks) · [Base packages](requirements.txt) · [Saved model](outputs/phase_04/primary_model/EXP_004_full_data_model.ubj)
+- **Rebuild the data from scratch.** Download GRQA v1.4, put the source files under `data/raw/GRQA/`, and run the data-check and preparation notebooks. [Data download](https://zenodo.org/records/15335450) · [Expected files](docs/data_registry.csv)
