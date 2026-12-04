@@ -1,5 +1,7 @@
 # River Water Quality Prediction
 
+![Workflow: collect river records, prepare daily data, train XGBoost on four station groups, then test on the fifth and repeat](river-water-quality-workflow.jpg)
+
 This project asks a simple question: **How well do routine water tests estimate dissolved oxygen at river monitoring stations the model has never seen?**
 
 Dissolved oxygen is the oxygen in water that fish and other aquatic organisms need. We used water measurements taken on the same day as the oxygen reading to see how closely a model could estimate it.
